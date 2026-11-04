@@ -24,6 +24,13 @@ for (const it of m.itineraries || []) {
   if ((it.stops || []).length < 2) errors.push(`itineraries[${it.id}]: minimal 2 pemberhentian`);
   for (const st of it.stops || []) if (!ids.has(st.placeId)) errors.push(`itineraries[${it.id}]: placeId ${st.placeId} tidak ada`);
 }
+for (const p of m.promos || []) {
+  const tag = `promos[${p.id}] "${p.title}"`;
+  if (!p.id || !p.title) errors.push(`${tag}: id dan title wajib`);
+  if (p.placeId && !ids.has(p.placeId)) errors.push(`${tag}: placeId ${p.placeId} tidak ada`);
+  if (p.until && !/^\d{4}-\d{2}-\d{2}$/.test(p.until)) errors.push(`${tag}: until harus YYYY-MM-DD`);
+  if (p.image?.src && !/^https?:/.test(p.image.src) && !existsSync(new URL(p.image.src, root))) errors.push(`${tag}: berkas foto tidak ada: ${p.image.src}`);
+}
 for (const j of m.jlsPoints || []) if (j.placeId && !ids.has(j.placeId)) errors.push(`jlsPoints[${j.id}]: placeId ${j.placeId} tidak ada`);
 
 if (errors.length) {

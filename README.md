@@ -48,3 +48,25 @@ git add -A && git commit -m "foto tempat" && git push
 
 Daftar nama folder ada di `foto-baru/DAFTAR.md`. Folder `foto-baru/` berisi foto asli dan tidak ikut di-push (ada di `.gitignore`).
 Menjalankan skrip lagi akan mengganti foto milik sendiri, sedangkan foto dari sumber lain (mis. Wikimedia Commons) tetap dipertahankan.
+
+## Promo & iklan (`promos`)
+
+Daftar promo yang tampil di beranda bagian "Promo & Rekomendasi" (otomatis berlabel **Iklan**). Kosong = hanya kartu ajakan "Pasang iklan".
+Email penerima iklan ada di `app.adsEmail` (tampil di Pengaturan → Kirim Iklan).
+
+```json
+{ "id": "p1", "title": "Diskon 10% semua menu", "desc": "Warung Bu Yani, buka 08.00–21.00",
+  "badge": "10% OFF", "colors": ["#e07a2c", "#b4492a"],
+  "image": { "src": "images/promo/p1.jpg" },
+  "placeId": "12", "url": "", "whatsapp": "6281234567890", "mapsUrl": "", "phone": "", "until": "2026-12-31" }
+```
+
+Saat diketuk, prioritas aksi: `placeId` (buka detail tempat di aplikasi) → `url` → `whatsapp` → `mapsUrl` → `phone`.
+Promo disembunyikan otomatis setelah tanggal `until`.
+
+## Review layanan
+
+`scripts/fetch-reviews.mjs` juga mengambil review Google Maps untuk tiap item layanan (RS, SPBU, penginapan, rental, dst.),
+kunci di `reviews.json` = `placeId` item. 6 review per item, diperbarui bila data > 30 hari; paksa semua dengan `FORCE_SERVICES=1`.
+Bila hasil pencarian salah tempat, isi `reviewDataId` pada item itu. Item juga boleh punya `desc`, `hours`, dan `facilities` (daftar teks)
+yang otomatis tampil di halaman detail.

@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "updatedAt": "2026-11-03",
+  "version": 15,
+  "updatedAt": "2026-11-05",
   "categories": [
     {
       "id": "semua",
@@ -2655,7 +2655,8 @@
     "donationUrl": "",
     "requestEndpoint": "",
     "contactEmail": "",
-    "donors": []
+    "donors": [],
+    "adsEmail": "conto@gmail.com"
   },
   "privacy": {
     "updatedAt": "2026-11-03",
@@ -2743,5 +2744,6 @@
         "p": "This policy may be updated. The last update date is shown at the top of this page."
       }
     ]
-  }
+  },
+  "promos": []
 }
