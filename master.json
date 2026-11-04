@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 17,
   "updatedAt": "2026-11-05",
   "categories": [
     {
@@ -2745,5 +2745,79 @@
       }
     ]
   },
-  "promos": []
+  "promos": [
+    {
+      "id": "contoh-warung",
+      "slot": "carousel",
+      "title": "Warung Contoh · Diskon 10%",
+      "desc": "CONTOH IKLAN. Ganti dengan promo warung asli.",
+      "badge": "10% OFF",
+      "colors": [
+        "#e07a2c",
+        "#b4492a"
+      ],
+      "url": "",
+      "until": "2027-12-31"
+    },
+    {
+      "id": "contoh-wisata",
+      "slot": "carousel",
+      "title": "Paket Wisata Contoh · Gratis Parkir",
+      "desc": "CONTOH IKLAN. Promo tempat wisata tampil seperti ini.",
+      "badge": "GRATIS",
+      "colors": [
+        "#2f6fe0",
+        "#1b3f9a"
+      ],
+      "until": "2027-12-31"
+    },
+    {
+      "id": "contoh-hero",
+      "slot": "hero",
+      "title": "Pasang Iklanmu di Sini",
+      "desc": "CONTOH IKLAN SLIDER · Warung, wisata, penginapan",
+      "colors": [
+        "#7b3fe4",
+        "#3a1d8a"
+      ],
+      "until": "2027-12-31"
+    },
+    {
+      "id": "contoh-list",
+      "slot": "list",
+      "title": "Homestay Contoh · Diskon Akhir Pekan",
+      "desc": "CONTOH IKLAN. Iklan di daftar terdekat dibedakan dengan label Iklan.",
+      "badge": "PROMO",
+      "emoji": "🏡",
+      "colors": [
+        "#3d9a8b",
+        "#17605a"
+      ],
+      "cta": "Lihat promo",
+      "until": "2027-12-31"
+    }
+  ],
+  "events": [
+    {
+      "id": "ev-jamnas-rxking",
+      "title": "Jamnas RX King Pacitan",
+      "emoji": "🏍️",
+      "date": "2026-11-21",
+      "endDate": "2026-11-22",
+      "time": "Mulai pagi (jadwal menyusul)",
+      "location": "Pacitan (lokasi menyusul)",
+      "organizer": "Komunitas RX King (contoh)",
+      "desc": "CONTOH EVENT. Jambore Nasional (Jamnas) komunitas motor RX King akan berkumpul di Pacitan. Ribuan rider diperkirakan datang, jadi penginapan dan jalur utama bisa ramai.",
+      "tips": [
+        "Pesan penginapan lebih awal",
+        "Isi bensin penuh sebelum berangkat",
+        "Gunakan jalur alternatif saat konvoi lewat"
+      ],
+      "colors": [
+        "#e8452c",
+        "#7a1d12"
+      ],
+      "example": true
+    }
+  ]
 }

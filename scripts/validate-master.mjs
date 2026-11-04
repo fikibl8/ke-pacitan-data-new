@@ -31,6 +31,13 @@ for (const p of m.promos || []) {
   if (p.until && !/^\d{4}-\d{2}-\d{2}$/.test(p.until)) errors.push(`${tag}: until harus YYYY-MM-DD`);
   if (p.image?.src && !/^https?:/.test(p.image.src) && !existsSync(new URL(p.image.src, root))) errors.push(`${tag}: berkas foto tidak ada: ${p.image.src}`);
 }
+for (const e of m.events || []) {
+  const tag = `events[${e.id}] "${e.title}"`;
+  if (!e.id || !e.title || !e.location) errors.push(`${tag}: id, title, location wajib`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(e.date || '')) errors.push(`${tag}: date harus YYYY-MM-DD`);
+  if (e.endDate && (!/^\d{4}-\d{2}-\d{2}$/.test(e.endDate) || e.endDate < e.date)) errors.push(`${tag}: endDate harus YYYY-MM-DD dan tidak sebelum date`);
+  if (e.placeId && !ids.has(e.placeId)) errors.push(`${tag}: placeId ${e.placeId} tidak ada`);
+}
 for (const j of m.jlsPoints || []) if (j.placeId && !ids.has(j.placeId)) errors.push(`jlsPoints[${j.id}]: placeId ${j.placeId} tidak ada`);
 
 if (errors.length) {

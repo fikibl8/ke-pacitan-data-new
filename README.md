@@ -70,3 +70,15 @@ Promo disembunyikan otomatis setelah tanggal `until`.
 kunci di `reviews.json` = `placeId` item. 6 review per item, diperbarui bila data > 30 hari; paksa semua dengan `FORCE_SERVICES=1`.
 Bila hasil pencarian salah tempat, isi `reviewDataId` pada item itu. Item juga boleh punya `desc`, `hours`, dan `facilities` (daftar teks)
 yang otomatis tampil di halaman detail.
+
+## Event (`events`)
+
+Acara yang tampil di beranda ("Event Sebentar Lagi") dan halaman detail event. Event otomatis hilang setelah `endDate` (atau `date`) lewat.
+
+```json
+{ "id": "ev1", "title": "Nama event", "emoji": "🏍️", "date": "2026-11-21", "endDate": "2026-11-22",
+  "time": "08.00 WIB", "location": "Alun-alun Pacitan", "organizer": "Penyelenggara",
+  "desc": "Deskripsi", "tips": ["Saran 1"], "colors": ["#e8452c", "#7a1d12"],
+  "lat": -8.2, "lng": 111.1, "placeId": "1", "url": "https://...", "image": { "src": "images/events/ev1.jpg" }, "example": false }
+```
+`example: true` menampilkan penanda "CONTOH DATA" (hapus bila sudah data resmi). `lat`/`lng` atau `placeId` mengaktifkan tombol navigasi.
