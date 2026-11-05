@@ -2654,9 +2654,9 @@
   "app": {
     "donationUrl": "",
     "requestEndpoint": "",
-    "contactEmail": "",
+    "contactEmail": "kepacitan1001@gmail.com",
     "donors": [],
-    "adsEmail": "conto@gmail.com"
+    "adsEmail": "kepacitan1001@gmail.com"
   },
   "privacy": {
     "updatedAt": "2026-11-03",
