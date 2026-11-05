@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "updatedAt": "2026-11-05",
   "categories": [
     {
@@ -57,6 +57,10 @@
     {
       "id": "religi",
       "label": "🕌 Religi"
+    },
+    {
+      "id": "minat",
+      "label": "🧗 Minat Khusus"
     }
   ],
   "heroSlides": [
@@ -1654,6 +1658,92 @@
       ],
       "tiktokIds": [],
       "updatedAt": "2026-11-03"
+    },
+    {
+      "id": "32",
+      "name": "Luweng Ombo",
+      "short": "Gua Vertikal Gunung Sewu",
+      "category": "minat",
+      "popular": false,
+      "lat": -8.2,
+      "lng": 110.93,
+      "reviewQuery": "Luweng Ombo Donorojo Pacitan",
+      "location": "Donorojo, Kab. Pacitan",
+      "desc": "Gua vertikal di Kawasan Karst Gunung Sewu (UNESCO Global Geopark) dengan mulut gua lebar dan poros dalam. Khusus petualang berpengalaman: wajib peralatan vertikal dan pemandu/komunitas penelusur gua. Titik peta masih perkiraan, cek ulang ke pemandu.",
+      "colors": [
+        "#5b6b4a",
+        "#2c3a24"
+      ],
+      "price": "Cek di lokasi",
+      "hours": "Atas izin pemandu / komunitas",
+      "costs": [
+        [
+          "Tiket / Pemandu",
+          "Cek di lokasi"
+        ],
+        [
+          "Peralatan",
+          "Wajib vertikal (tali, harness, helm)"
+        ]
+      ],
+      "tags": [
+        "🧗 Caving Vertikal",
+        "⚠️ Perlu Pemandu",
+        "🌿 Geopark Gunung Sewu"
+      ],
+      "facilities": [],
+      "views": [
+        {
+          "name": "Luweng Ombo",
+          "sub": "Gua Vertikal Gunung Sewu"
+        }
+      ],
+      "tiktokIds": [],
+      "images": [],
+      "updatedAt": "2026-11-05"
+    },
+    {
+      "id": "33",
+      "name": "Luweng Jaran",
+      "short": "Gua Vertikal & Sistem Gua",
+      "category": "minat",
+      "popular": false,
+      "lat": -8.17,
+      "lng": 111.05,
+      "reviewQuery": "Luweng Jaran Punung Pacitan",
+      "location": "Kec. Punung, Kab. Pacitan",
+      "desc": "Sistem gua vertikal di Kawasan Karst Gunung Sewu, dikenal di kalangan penelusur gua (caver). Butuh peralatan khusus dan pendamping lokal; tidak cocok untuk wisatawan umum. Titik peta masih perkiraan, cek ulang ke pemandu.",
+      "colors": [
+        "#5b6b4a",
+        "#2c3a24"
+      ],
+      "price": "Cek di lokasi",
+      "hours": "Atas izin pemandu / komunitas",
+      "costs": [
+        [
+          "Tiket / Pemandu",
+          "Cek di lokasi"
+        ],
+        [
+          "Peralatan",
+          "Wajib vertikal (tali, harness, helm)"
+        ]
+      ],
+      "tags": [
+        "🧗 Caving Vertikal",
+        "⚠️ Perlu Pemandu",
+        "🌿 Geopark Gunung Sewu"
+      ],
+      "facilities": [],
+      "views": [
+        {
+          "name": "Luweng Jaran",
+          "sub": "Gua Vertikal & Sistem Gua"
+        }
+      ],
+      "tiktokIds": [],
+      "images": [],
+      "updatedAt": "2026-11-05"
     }
   ],
   "services": [
