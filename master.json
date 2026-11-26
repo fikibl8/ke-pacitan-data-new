@@ -1,6 +1,6 @@
 {
-  "version": 18,
-  "updatedAt": "2026-11-05",
+  "version": 19,
+  "updatedAt": "2026-11-26",
   "categories": [
     {
       "id": "semua",
@@ -547,7 +547,13 @@
       "lng": 111.099311,
       "popular": true,
       "placeId": "ChIJhYKMSddheS4RhHV7ZWwjjV8",
-      "updatedAt": "2026-11-03"
+      "updatedAt": "2026-11-26",
+      "images": [
+        {
+          "src": "images/places/samudra-asri-20261126163310814342.jpg",
+          "credit": "Foto: Ke Pacitan"
+        }
+      ]
     },
     {
       "colors": [
@@ -1744,6 +1750,22 @@
       "tiktokIds": [],
       "images": [],
       "updatedAt": "2026-11-05"
+    },
+    {
+      "id": "34",
+      "name": "Tempat baru",
+      "short": "",
+      "category": "wisata",
+      "location": "",
+      "desc": "",
+      "lat": -8.2,
+      "lng": 111.1,
+      "popular": false,
+      "images": [],
+      "colors": [
+        "#3a8fc0",
+        "#2a6a8a"
+      ]
     }
   ],
   "services": [
