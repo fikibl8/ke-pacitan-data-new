@@ -3,7 +3,7 @@
     "matched": "Pantai Klayar",
     "address": "Jawa Timur, Indonesia",
     "rating": 4.6,
-    "total": 4045,
+    "total": 4046,
     "mapsUri": "https://www.google.com/maps/search/?api=1&query=Pantai%20Klayar%20Donorojo%20Pacitan",
     "dataId": "0x2e7bdd06d680355b:0x58480ba5c93ad64c",
     "reviews": [
@@ -35,25 +35,25 @@
         "author": "Rendy Irwansyah",
         "rating": 5,
         "text": "bagus pantainya..  datang di hari selasa pantainya serasa milik sendiri, sepi pengunjung, kl week end mungkin sangat ramai..  ombaknya besar jadi dilarang berenang,,",
-        "time": "seminggu lalu"
+        "time": "2 minggu lalu"
       },
       {
         "author": "Bisma",
         "rating": 5,
         "text": "bagus tempat nya",
-        "time": "2 minggu lalu"
+        "time": "3 minggu lalu"
       },
       {
         "author": "Puji Hastuti",
         "rating": 5,
         "text": "Pantainya bersih...toilet banyak tanpa antri.. sangat bagus pemandangannya...",
-        "time": "2 minggu lalu"
+        "time": "3 minggu lalu"
       },
       {
         "author": "Fadjar Edhi",
         "rating": 5,
         "text": "Geologinya baguuus banget..omabaknya kencang tp tetep hrs hati2..makanan/resto ramah di kantong..penginapan rumah kayun jg ramah dikantong",
-        "time": "4 bulan lalu"
+        "time": "5 bulan lalu"
       },
       {
         "author": "Virgonian 1985",
@@ -73,22 +73,10 @@
     "matched": "Goa Gong Pacitan",
     "address": "RXPH+6W9, Jl. Gua Gong, Salam, Bomo, Kec. Punung, Kabupaten Pacitan, Jawa Timur 63553, Indonesia",
     "rating": 4.4,
-    "total": 5729,
+    "total": 5730,
     "mapsUri": "https://www.google.com/maps/search/?api=1&query=Goa%20Gong%20Punung%20Pacitan",
     "dataId": "0x2e7961f000000001:0x15ff9ab263f0d34e",
     "reviews": [
-      {
-        "author": "Nino Ardhiansyah",
-        "rating": 5,
-        "text": "Goa Gong, Pacitan, menyuguhkan keindahan alam bawah tanah yang luar biasa. Formasi stalaktit dan stalagmit yang indah dengan pencahayaan yang memukau menciptakan pengalaman wisata yang unik dan mengesankan. Menjelajahi keajaiban alam ini bersama keluarga menjadi pengalaman dan kenangan yang tak terlupakan. A must-visit destination in Pacitan!",
-        "time": "2 minggu lalu"
-      },
-      {
-        "author": "Yahya Saifudin",
-        "rating": 4,
-        "text": "Untuk masuk keGoa antri dulu kalau ramai karena pengunjung yang masuk dibatasi biar aman & nyaman.\nKondisi didalam cukup gerah karena ramai pengunjung, tpi dibeberapa spot terdapat kipas angin besar yang cukup untuk menyejukkan kondisi\nKalau mau kesini mending bawa kipas portable saja atau bisa beli dipedagang depan goa",
-        "time": "2 minggu lalu"
-      },
       {
         "author": "Dewi Fitriyanti",
         "rating": 5,
@@ -102,40 +90,52 @@
         "time": "2 bulan lalu"
       },
       {
-        "author": "Maghfira AIRA",
-        "rating": 5,
-        "text": "wonderful cave",
-        "time": "seminggu lalu"
-      },
-      {
-        "author": "Happy Tour Surabaya",
-        "rating": 5,
-        "text": "Petugas loket sangat membantu",
-        "time": "seminggu lalu"
-      },
-      {
-        "author": "Firin Dadus",
-        "rating": 5,
-        "text": "Bagus dan cukup terawat. Banyak asesoris dan jajanan yang bisa dinikmati dengan harga yang sangat murah.",
-        "time": "2 minggu lalu"
-      },
-      {
         "author": "Jatmiko Guava",
         "rating": 5,
         "text": "Baru pertama kali kesini, seni alam yg luar biasa. Perlu di kembangkan lagi untuk menyemarakkan suasana Gua Gong. Perlu di tambah playground buat anak, dan pengembangan keterampilan yg lain seperti area panjat tebing sekaligus tempat latihan athlet, ataupun wahana yg lain. Jadi tidak monoton hanya gua dan pusat oleh oleh saat perjalanan keluar dari lokasi wisata. Dan perlu di tambahkan lagi kipas angin dan blower di dalam goa supaya sirkulasi oksigen berjalan menjadikan tidak begitu pengap. Ayo terus berkembangan dan meningkatkan perekonomian masyarakat!!",
         "time": "3 bulan lalu"
       },
       {
+        "author": "Nino Ardhiansyah",
+        "rating": 5,
+        "text": "Goa Gong, Pacitan, menyuguhkan keindahan alam bawah tanah yang luar biasa. Formasi stalaktit dan stalagmit yang indah dengan pencahayaan yang memukau menciptakan pengalaman wisata yang unik dan mengesankan. Menjelajahi keajaiban alam ini bersama keluarga menjadi pengalaman dan kenangan yang tak terlupakan. A must-visit destination in Pacitan!",
+        "time": "3 minggu lalu"
+      },
+      {
+        "author": "klm Br",
+        "rating": 5,
+        "text": "Very impressive !",
+        "time": "1 hari lalu"
+      },
+      {
+        "author": "Alfred Benediktus Jogo Ena",
+        "rating": 5,
+        "text": "Gua Gong, gua alami yang eksotis",
+        "time": "1 hari lalu"
+      },
+      {
+        "author": "Maghfira AIRA",
+        "rating": 5,
+        "text": "wonderful cave",
+        "time": "2 minggu lalu"
+      },
+      {
         "author": "Achmad Syaiful Umam",
         "rating": 5,
         "text": "Klo bw mobil n motor lebih baik parkir di lokasi sekaligus bayar tiket. Karna parkiran bis beda dan lumayan jaraknya.\nDi pintu goa akan ada yg menawarkan pandu wisata dan sewa senter. Jika tak salah pandu 30k n sewa senter 5k. Di dalam goa ikuti saja jalurnya dan hati2 licin. Kadang ada yg menawarkan foto langsung jadi.\nKondisi pedagang kadang kasihan, pernah beli batu akik, perut penjual bunyi kelaparan posis jam 3 lebih",
-        "time": "sebulan lalu"
+        "time": "2 bulan lalu"
       },
       {
-        "author": "Febrian CP",
+        "author": "bella agusviasari",
         "rating": 5,
-        "text": "#AyoDolanPacitan\n\nMasyaAllah, betapa indahnya ciptaan Tuhan, melihat banyaknya stalaktit (menggantung di langit gua) & stalagmit (menjulang dari lantai gua) di dalam Gua Gong. HTM saat itu: 20k dewasa, 5k utk anak2.\n\nsiapkan fisik karena perjalanan dari parkiran menuju depan/mulut gua & di dalam gua itu sendiri (naik/turunnya) lumayan menguras tenaga.\n\nada pemandunya (30k), bisa sewa senter (5k), &jg ada yg menawarkan jasa foto (20k pertitik bila dicetak, tapi luwes bisa kita minta semua file fotonya). melewati jalan keluar ada banyak penjual souvenir, baju, makanan dsb sebagai oleh2. toiletnya bersih, semua petugas, penjual disana ramah 🫰✅ #recommended",
+        "text": "Ini pas lebaran 2025 kesini, tempat nya jauh lebih baik dari sebelum sebelum nya. Di dalam goa nya sejuk bgt dan ga terlalu berasa pengap karna banyak blower, cuma banyak tangga aja, jadi buat yg bawa orangtua atau anak kecil harus benar benar di jaga takut nya jatuh. Disana juga ada penyewaan senter dan kipas. Trus bisa sewa pemandu juga kalo mau tau sejarah sejarah yg ada di dalam goa. Di dalam goa juga banyak abang abang foto yg udh standby kalo mau foto cetak",
         "time": "5 bulan lalu"
+      },
+      {
+        "author": "Hanny Sofyanti",
+        "rating": 5,
+        "text": "Gua Gong, yang terletak di Desa Bodo, Kecamatan Punung, Kabupaten Pacitan, Jawa Timur, secara luas diakui sebagai gua tercantik di Asia Tenggara. Julukan ini tidak berlebihan, karena saat melangkah masuk ke dalamnya, Anda akan disuguhi panorama perut bumi yang luar biasa megah, layaknya sebuah istana kristal tersembunyi.",
+        "time": "4 bulan lalu"
       }
     ]
   },
@@ -143,7 +143,7 @@
     "matched": "Pantai Watu Karung",
     "address": "Pringkuku, Ketro, Watukarung, Kec. Pacitan, Kabupaten Pacitan, Jawa Timur 63552, Indonesia",
     "rating": 4.7,
-    "total": 5684,
+    "total": 5688,
     "mapsUri": "https://www.google.com/maps/search/?api=1&query=Pantai%20Watukarung%20Pringkuku%20Pacitan",
     "dataId": "0x2e7bddbf96872fd7:0x7c92ceca8bdb5a3a",
     "reviews": [
@@ -152,6 +152,12 @@
         "rating": 5,
         "text": "Pantai dengan pasir putih nya yang indah , bersih , air nya jernih dengan Pemandangan nya yang eksotis . Suasananya semakin indah & syahdu saat senja hari , SUNSET nya sangat indah . Banyak Penginapan / Homestay di area dekat pantai . Ombak nya tidak terlalu besar , aman untuk bermain air & cocok / bisa juga untuk surfing . Sangat rekomen di jadikan Tujuan Wisata bersama keluarga .",
         "time": "sebulan lalu"
+      },
+      {
+        "author": "Nike",
+        "rating": 5,
+        "text": "Wisata pantai di Pacitan gx da bosen nya, view nya keren top maksimal, salah satunya watu karung, disini banyak banget penginapan Krn memang disini banyak wisatawan bule. Warung makan juga banyak dan harga standar, weekday sepi. Bisa jadi Rekomen buat kalian yg mau main ke Pacitan 👍👍",
+        "time": "2 hari lalu"
       },
       {
         "author": "Dewi Fitriyanti",
@@ -166,28 +172,28 @@
         "time": "4 bulan lalu"
       },
       {
+        "author": "wahyu dwy",
+        "rating": 5,
+        "text": "Natural hidengems du jatim",
+        "time": "16 jam lalu"
+      },
+      {
+        "author": "Adzkia Adiba",
+        "rating": 4,
+        "text": "Pantai dengan pasir putih kasar yang indah,walaupun harus melewati jalan yang extrim berkelok naik turu😫,tp Alhamdulillah terbayarkan dengan pemandangan yang indah,",
+        "time": "21 jam lalu"
+      },
+      {
+        "author": "Alfred Benediktus Jogo Ena",
+        "rating": 5,
+        "text": "Menyusur sungai\nMendebar dada di pantai\nAir berisi dan bernafas",
+        "time": "2 hari lalu"
+      },
+      {
         "author": "Wahyu Eko",
         "rating": 5,
         "text": "Pantainya relatif sepi meski pas hari libur nasional. Kondisinya cukup bersih dan masih asri. Jalan menuju pantai relatif sempit, berliku-liku, dengan tanjakan lumayan. Mobil jika papasan harus mepet tepi jalan atau mengalah. Kendaraan paling besar yang bisa masuk hanya elf, bus besar tidak bisa. Tiket tergolong mahal jika dibandingkan pantai di gunung kidul. Dewasa tiket 15.000 dan anak 8.000. Tiket itu hanya dapat akses ke pantai watukarung, pantai kasap, dan kali cokel. Pantai ini cocok buat yang mau cari pantai alternatif di gunung kidul. Catatan tambahan, jika kalian dari klaten, jangan ikuti google maps jika diarahkan belok kanan sebelum pasar giribelah. Lurus saja ikuti jalan raya yang menuju ke pacitan. Jika belok, nanti diarahkan melewati jalan pedesaan yang sempit dan rusak.",
         "time": "5 bulan lalu"
-      },
-      {
-        "author": "Endang Sonny",
-        "rating": 5,
-        "text": "Pantai Watu karung merupakan salah satu pantai di Pacitan yang wajib dikunjungi. Akses menuju Pantai dari pusat Pacitan banyak jalan turun naik dan sempit tetapi masih mudah untuk dilalui mobil kecil. Akses menuju sana juga sudah halus jalannya.\nTiket masuk 15.000 di pos untuk 2 pantai yaitu watukarung dan kasap. Dari loket lurus sedikit nanti belok ke kanan untuk ke pantai watukarung lalu nanti banyak parkiran warga di dekat pantainya. Waktu itu saya dikenai parkir 10.000.\nSaya tiba di pantai pukul 06.15, kondisi laut sedang surut. Di pinggir pantai banyak persewaan gazebo. Untuk menuju ke pantainya agak menurun sehingga untuk orang tua cukup usaha karena ketika naik ke pinggir pantai yang cukup tinggi.\nUntuk kondisi pantai bersih dengan pasir putih yang halus, saat itu sedang surut sehingga bisa menuju tengah. Pantai ini tipe pantai yang pinggirnya banyak terumbu karang sehingga perlu hati hati karena karangnya kadang tajam dan licin. Dari karang karang itu kita bisa melihat makhluk laut seperti siput, ikan kecil, kepiting kecil, dsb.\nKami disana sampai jam 8 dan air sudah pasang tetapi ombak nya tidak kencang sehingga cocok digunakan bermain air dengan anak-anak. Sinyal internet disini mudah",
-        "time": "1 hari lalu"
-      },
-      {
-        "author": "Etna Farikha",
-        "rating": 5,
-        "text": "Pagi hari lebih syahdu",
-        "time": "2 minggu lalu"
-      },
-      {
-        "author": "Nino Ardhiansyah",
-        "rating": 5,
-        "text": "Watu Karung Beach, Pacitan, offers breathtaking coastal scenery with pristine white sand, crystal-clear blue waters, and iconic rock formations. Its exotic and peaceful atmosphere makes it the perfect place to enjoy nature, unwind, and spend quality time with family. A little paradise in Pacitan! 🌊🏝️",
-        "time": "2 minggu lalu"
       },
       {
         "author": "Nur Fitri",
@@ -200,12 +206,6 @@
         "rating": 5,
         "text": "🌊 View pantainya indah\nPantai ini terkenal dengan pasir putih, air laut biru, dan batu karang besar yang jadi ciri khasnya. Banyak pengunjung suka suasananya yang masih alami dan bersih.\n🏄 Surga buat surfing\nOmbaknya cukup besar dan sering jadi spot favorit para surfer, bahkan dikenal sampai wisatawan luar daerah maupun mancanegara.\n📸 Banyak spot foto bagus\nKarang besar, garis pantai, dan suasana sekitar bikin banyak sudut terlihat estetik untuk foto-foto.\n🌅 Cocok buat healing & menikmati sunset\nVibes pantainya tenang dan tidak terlalu ramai, enak buat santai sambil menikmati suara ombak dan sunset sore hari.\n🚗 Fasilitas cukup memadai\nSudah ada area parkir, warung makan, hingga penginapan di sekitar pantai sehingga cukup nyaman untuk wisatawan.\n⚠️ Yang perlu diperhatikan\nOmbak cukup besar, jadi harus hati-hati saat bermain air\nJalan menuju lokasi ada beberapa bagian yang berkelok\nSaat weekend atau musim liburan bisa lebih ramai\n⭐️ Overall:\nPantai yang cocok untuk menikmati suasana alam khas Pacitan dengan view cantik, ombak ikonik, dan suasana yang masih asri.",
         "time": "6 bulan lalu"
-      },
-      {
-        "author": "Cah Kalong",
-        "rating": 5,
-        "text": "Mantap, pantai luas relatif bersih, biasa buat selancar, pasirnya putih banyak penjual dan gazebo buat santai.",
-        "time": "3 bulan lalu"
       }
     ]
   },
@@ -218,22 +218,22 @@
     "dataId": "0x2e7bdf788a80f7e5:0x70d76e7e93f91166",
     "reviews": [
       {
-        "author": "Prastiya Anjasmara",
-        "rating": 5,
-        "text": "toko oleh oleh Pacitan paling banyak makanan khas pastikan di sini seperti tahu tuna lo lah itu nah risol ayam berada yang khas pastikan dia itu saleh pisang terus kerupuk tuna kerupuk berkurban duniawi juga banyak per Kripikan juga banyak terus macam-macam olahan ikan laut juga banyak pokoknya kalau kamu main ke Pacitan wajib mampir ke sini",
-        "time": "2 minggu lalu"
-      },
-      {
         "author": "Novi Fadhilah Rahma",
         "rating": 5,
         "text": "Kesini tanggal 25 Agustus 2026 sekitar pukul 17.00 WIB.\nMenyediakan banyak jenis oleh-oleh.\nAda keripik dan frozen food yang terbuat dari tuna.\nHarganya murah, rasanya juga enak.\nKalau sedang di Pacitan, jangan lupa mampir kesini untuk beli oleh-oleh ya! 😉",
         "time": "2 bulan lalu"
       },
       {
+        "author": "Prastiya Anjasmara",
+        "rating": 5,
+        "text": "toko oleh oleh Pacitan paling banyak makanan khas pastikan di sini seperti tahu tuna lo lah itu nah risol ayam berada yang khas pastikan dia itu saleh pisang terus kerupuk tuna kerupuk berkurban duniawi juga banyak per Kripikan juga banyak terus macam-macam olahan ikan laut juga banyak pokoknya kalau kamu main ke Pacitan wajib mampir ke sini",
+        "time": "3 minggu lalu"
+      },
+      {
         "author": "Riris Nurbintari",
         "rating": 5,
         "text": "Ada di pusat kota, pinggir jalan, parkir luas, ada toilet dan mushola. Harga terjangkau. Tidak bisa bayar pakai QRIS, bisa debit kartu atm, cash atau transfer (minimal Rp 100.000)",
-        "time": "2 minggu lalu"
+        "time": "3 minggu lalu"
       },
       {
         "author": "Channel Inspirasi Bersama",
@@ -245,13 +245,13 @@
         "author": "Ato Bralink",
         "rating": 5,
         "text": "Tempat oleh² di Pacitan yg lengkap dengan harga yg ramah",
-        "time": "5 hari lalu"
+        "time": "seminggu lalu"
       },
       {
         "author": "Heni Susanto",
         "rating": 5,
         "text": "Pusat oleh oleh khas pacitan",
-        "time": "3 minggu lalu"
+        "time": "4 minggu lalu"
       },
       {
         "author": "Syafrina Fuadhah",
@@ -283,7 +283,7 @@
     "matched": "SPBU Pertamina 54.635.07 Soge",
     "address": "Jl. Jalur lintas selatan, Soge, Sidomulyo, Kec. Ngadirojo, Kabupaten Pacitan, Jawa Timur 63511, Indonesia",
     "rating": 4.3,
-    "total": 93,
+    "total": 95,
     "mapsUri": "https://www.google.com/maps/search/?api=1&query=SPBU%20Pertamina%2054.635.07%20Soge",
     "dataId": "0x2e795d8eb28fd797:0x923d58933bd5fd33",
     "reviews": [
@@ -309,19 +309,19 @@
         "author": "Wahyu Aji",
         "rating": 1,
         "text": "Pegawainya cuek, laki laki badan besar dan hitam, sangat tidak ramah, perlu di training lagi, atau di keluarkan saja. Tidak niat bekerja mending tidak usah bekerja",
-        "time": "5 hari lalu"
+        "time": "seminggu lalu"
       },
       {
         "author": "I A M",
         "rating": 5,
         "text": "depan pantai.. kren bget.. lmyan pnass..",
-        "time": "seminggu lalu"
+        "time": "2 minggu lalu"
       },
       {
         "author": "Service Elecktro Pak Gun gunawan",
         "rating": 5,
         "text": "SPBU bersih terawat dan pelayanan yang prima",
-        "time": "sebulan lalu"
+        "time": "2 bulan lalu"
       },
       {
         "author": "Tarmuji Muzi",
@@ -434,12 +434,6 @@
         "time": "Diedit 2 bulan lalu"
       },
       {
-        "author": "Rizky Awaludin",
-        "rating": 5,
-        "text": "tempat langganan ikan goreng paling uwenaak di pacitan.\nkalo ke pacitan selalu beli oleh oleh ikan goreng disini. jadi pilihannya banyak banget, paling umum ada marlin goreng, ikan kelong (hiu), udang besar, udang kecil, ikan layur, tuna, cumi, kepiting kecil goreng crispy, dan ikan kecil\". selain ikan goreng ada juga tahu tuna, sayur kalakan, ikan asap, dan sambal cocolnya ini juga enak pol. buat harganya berubah\" ya, soalnya tergantung cuaca, kalian bisa beli kiloan, setengah, sampai ons. misal nyebutin harga tetep dikasih. seringnya beli 20 ribu per menu. oiya kamu juga free icip\" ditempat yaa.\nkalo mau beli langsung aja ngomong ke ibunya beli berapa gitu, tapi inget harus dulu\"an sama customer lainnya ya. buat pelayanannya tergantung sama ibu yang mana, ada yang cuek, ada juga yang ramah. kalo kamu belinya banyak pasti diramahin wkwkwk.\nyang aku kurang suka akhir\" ini juga ada kang parkirnya yang tiba\" nagih uang parkir padahal ngga natain motor hmm. semoga bisa diperbaiki yaa.",
-        "time": "7 bulan lalu"
-      },
-      {
         "author": "Tyas Soetedjo",
         "rating": 5,
         "text": "No endorse tp ngasih full bintang 5\n\nHarus banget kesini!\nWajib!\n\nAwalnya pasti males beli apa lg yg ga terlalu suka ikan laut.\n\nJualannya di teras dan halaman rumah.\n\nTapiii .liat ikan laut goreng tepung yg panas2 diangkat dari wajan..omg. terlihat menggiurkan\n\nYg awalnya cuma iseng beli pasti bakalan borong krn emang seenak itu dimakan panas2.\n\nDijualnya kiloan, paling sedikit stgh kilo. Entah apa krn pas kesana lg liburan lebaran ya.\n\nIbu2 yg jualinnya baik2 dan rame.\n\nMinta cobain aja biar yakin mw borong brp kilo haha.. boleh kok nyobain.\n\nKakap tepung enak, Sayang lupa nama ikan satunya itu lebih enak lg lembut ky dori, ditepungin, makan panas2. Hmm\n\nIkan tuna asapnya enak dan murah bgt sebungkus isi 6 ekor tuna cuma 30rb (apr2025)\n\nPastinya smua difoto ini saya beli & smua enak.\n\nRugi beli cuma dikit.\n\nMaksudnya buat oleh2 yg ada dipangku dimobil udh abis dicemilin.\nCocolin saos sambel enak jg.\n\nHarga murah bgt.\nIkannya fresh ga bau amis\n\nJualannya ga cuma ikan goreng, ada macem2 olahan dari laut.\n\nLokasi rumah yg jual dipinggir jalan.\nParkiran dpn rumahnya. Ada tukang parkir yg ngatur.\n\nNote: saat sedang penuh pembeli apa lg saat liburan mungkin bisa dibuat sistem nomor antrian, krn penjual sibuk nimbang dan bungkus jd ga liat mana yg antri duluan malah keduluan pembeli yg tdk tertib & nyerobot antrian.\n\nHarus kesini kalo lagi ada di kota Pacitan.\n\nBakalan kesana lagi.",
@@ -449,25 +443,31 @@
         "author": "Niken Dian A",
         "rating": 5,
         "text": "Bismillah. Alhamdulillah\n\nBeli oleh oleh berupa ikan yang sudah digoreng dan cemilan untuk perjalanan pulang.\n\nDari Pantai Pangasan, mampir dulu ke Ikan Goreng Bu Yani. Ndak jauh dari pertigaan jalan masuk menuju Pantai Teleng Ria. Parkiran luas, ada toiletnya. Tempat jualannya di seberang area parkir.\n\nBerjejer ikan, udang dan cumi yang sudah digoreng dan masih panas. Bahkan disediakan sambal kecap untuk dicocol saat ngicipi. Bisa dilihat juga saat menggorengnya, live cooking ceritanya. Ibunya ramah.\n\nBerat seperempat kilo untuk marlin, kelong/telong, udang, tuna @30k, cumi @35k. Dibungkus dengan daun jati dan kertas makan coklat. Tadi sempat lihat box coklat di rak belakangnya, mungkin bisa request pakai itu juga ya, ndak tanya sih.\n\nBuka jam 7-17\nSabtu, minggu dan hari libur jam 7-sehabisnya (biasanya Isya)\n\nQris? Ibunya bilang \"cash mawon\"\nNo Kang Parkir\n\nMakasih, moga sukses",
-        "time": "9 bulan lalu"
+        "time": "10 bulan lalu"
+      },
+      {
+        "author": "Rizky Awaludin",
+        "rating": 5,
+        "text": "tempat langganan ikan goreng paling uwenaak di pacitan.\nkalo ke pacitan selalu beli oleh oleh ikan goreng disini. jadi pilihannya banyak banget, paling umum ada marlin goreng, ikan kelong (hiu), udang besar, udang kecil, ikan layur, tuna, cumi, kepiting kecil goreng crispy, dan ikan kecil\". selain ikan goreng ada juga tahu tuna, sayur kalakan, ikan asap, dan sambal cocolnya ini juga enak pol. buat harganya berubah\" ya, soalnya tergantung cuaca, kalian bisa beli kiloan, setengah, sampai ons. misal nyebutin harga tetep dikasih. seringnya beli 20 ribu per menu. oiya kamu juga free icip\" ditempat yaa.\nkalo mau beli langsung aja ngomong ke ibunya beli berapa gitu, tapi inget harus dulu\"an sama customer lainnya ya. buat pelayanannya tergantung sama ibu yang mana, ada yang cuek, ada juga yang ramah. kalo kamu belinya banyak pasti diramahin wkwkwk.\nyang aku kurang suka akhir\" ini juga ada kang parkirnya yang tiba\" nagih uang parkir padahal ngga natain motor hmm. semoga bisa diperbaiki yaa.",
+        "time": "7 bulan lalu"
       },
       {
         "author": "Rommy Perdana Putra",
         "rating": 5,
         "text": "Beli oleh2 ikan, udang, tahu tuna, dll.",
-        "time": "1 hari lalu"
+        "time": "seminggu lalu"
       },
       {
         "author": "JhonRC RC",
         "rating": 5,
         "text": "Mbak yani pelayanan sangat ramah, harga sangat terjangkau sangat rekomendasi kalau ke pacitan beli ikan goreng buat oleh oleh, Terima kasih bu yani",
-        "time": "2 minggu lalu"
+        "time": "3 minggu lalu"
       },
       {
         "author": "Anggara Putra",
         "rating": 1,
         "text": "Semua enak tapi jujur bagian yang jualin goreng yang full make up jangan judes judes bikin badmood aja",
-        "time": "4 minggu lalu"
+        "time": "sebulan lalu"
       },
       {
         "author": "nicky minaj",
@@ -501,7 +501,7 @@
         "author": "Rissa Oktavia",
         "rating": 5,
         "text": "donatnya enak bangettt, tempatnya juga estetik😍 next mau beli lagi",
-        "time": "5 bulan lalu"
+        "time": "6 bulan lalu"
       },
       {
         "author": "Riza Afsari",
@@ -519,7 +519,7 @@
         "author": "Heris Pranowo",
         "rating": 5,
         "text": "Akhirnya bisa dapet cewe impian gw karna gw kasih donat dari oghut ini  thanks all 🥰",
-        "time": "9 bulan lalu"
+        "time": "10 bulan lalu"
       },
       {
         "author": "Tasya Yasmin",
@@ -543,8 +543,1181 @@
         "author": "Yhogi Gumelar",
         "rating": 5,
         "text": "Putri Istana suka dengan Donat ini 🪿",
-        "time": "9 bulan lalu"
+        "time": "10 bulan lalu"
       }
     ]
+  },
+  "32": {
+    "matched": "Goa Luweng Ombo",
+    "address": "RWJR+R79, Petung, Kalak, Kec. Donorojo, Kabupaten Pacitan, Jawa Timur 63554, Indonesia",
+    "rating": 4.3,
+    "total": 88,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJB2NFdnDbey4Rr5Jod-T3Fr4",
+    "dataId": "0x2e7bdb7076456307:0xbe16f7e4776892af",
+    "reviews": [
+      {
+        "author": "Purwoharjo village Chanel",
+        "rating": 3,
+        "text": "Ngeri, singlunen, phobia ketinggian.. pengamanan sangat kurang, masih berbahaya.",
+        "time": "9 tahun lalu"
+      },
+      {
+        "author": "Hyacintha Dian Tatiwi",
+        "rating": 4,
+        "text": "Goa vertikal terdalam di pulau Jawa. Luweng Ombo merupakan salah satu tempat geowisata di Pacitan dan sekitarnya.",
+        "time": "6 tahun lalu"
+      },
+      {
+        "author": "April Yoyoy",
+        "rating": 5,
+        "text": "Goa vertikal ada didalam area persawahan/alas. Dengan dia meter mulut goa yg begitu luas, sehingga bikin kaki kita gemetar saat berada di pinggirnya.\nPacitan is wonderfull.",
+        "time": "setahun lalu"
+      },
+      {
+        "author": "Ardika Senja Abadi",
+        "rating": 3,
+        "text": "Salah satu fenomena alam di Kabupaten Pacitan yang menjadi incaran para petualang dan pecinta alam adalah Luweng Ombo. Goa vertikal yang terletak di Desa Kalak, Donorojo ini memiliki kedalaman sekitar 130 meter dan  diameter mulut goa 50 meter.\n\nLorong – lorong yang terdapat dalam goa ini memiliki panjang mencapai  25 Km. Untuk menuju goa ini cukup mudah, karena dekat dengan jalan raya. Jaraknnya hanya  sekitar 10 meter sehingga terlihat sedikit atap-atap goanya.\n\nGoa ini merupakan tempat kesukaan para mahasiswa pecinta alam, seperti pada tgl 17 Ags 2010 dimana mahasiswa pecinta alam mengadakan upacara bendera dalam peringatan HUT ke-65 RI dan mengkibarkan merah putih dalam goa, ini sudah yang ke 4 kalinya dilakukan di luweng ini.\n\nBagi para penjelajah goa, ada titik-titik di mana mulut goa berbentuk horizontal sehingga para penelusur dapat beristirahat untuk melanjutkan penelusuran vertikal selanjutnya. Goa Luweng Ombo diklaim sebagai goa vertikal terdalam di Jawa. Dinding goa terlihat ditumbuhi lumut akibat adanya rembesan air pada dinding-dinding goa.",
+        "time": "8 tahun lalu"
+      },
+      {
+        "author": "Heny Hananto",
+        "rating": 5,
+        "text": "Wonxerfull",
+        "time": "3 bulan lalu"
+      },
+      {
+        "author": "Prayoga",
+        "rating": 5,
+        "text": "This cave is free, it is not closed and is open for free to everyone.",
+        "time": "setahun lalu"
+      },
+      {
+        "author": "Marpu Dokumen",
+        "rating": 5,
+        "text": "Sangat xtrims bgt lihat kebawah badan dan kepala puyeng gemetar🤕🤕",
+        "time": "setahun lalu"
+      },
+      {
+        "author": "Arif Sasono",
+        "rating": 5,
+        "text": "Gua vertikal terdalam se-Jawa. Dengan kedalaman mencapai 130 meter. Gua ini berbentuk seperti sumuran dengan diameter 50 meter, semakin ke dalam semakin lebar lagi. Untuk menuruni gua ini butuh peralatan SRT, serta fisik dan mental yang kuat selain tentu saja pengetahuan tentang penelusuran gua vertikal",
+        "time": "10 tahun lalu"
+      },
+      {
+        "author": "Accunk Geo",
+        "rating": 5,
+        "text": "Luweng Ombo-Kebon System adalah gua terdalam di Pulau Jawa (-245 mtr)",
+        "time": "7 tahun lalu"
+      },
+      {
+        "author": "agoest jayadi",
+        "rating": 5,
+        "text": "Kereen...berbentuk sumur yg lebar dan dualam... klw disini hati2 ama serangga (tawon) yg jadi penunggu...mantaaab wes",
+        "time": "9 tahun lalu"
+      }
+    ]
+  },
+  "33": {
+    "matched": "Goa Luweng Jaran",
+    "address": "Q2J4+WC4, Jlubang, Kec. Pringkuku, Kabupaten Pacitan, Jawa Timur 63552, Indonesia",
+    "rating": 4.4,
+    "total": 45,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJEXHLvn3eey4RzPnodHBfi08",
+    "dataId": "0x2e7bde7dbecb7111:0x4f8b5f7074e8f9cc",
+    "reviews": [
+      {
+        "author": "aziz PSS",
+        "rating": 5,
+        "text": "Begitu indah dan rekomendasi wisata minat khusus goa di pacitan",
+        "time": "3 tahun lalu"
+      },
+      {
+        "author": "Fahmi Metala",
+        "rating": 5,
+        "text": "Luweng Jaran terletak di kedalaman 45 meter vertikal. Pos pertama 15 meter lalu tiba di dataran dalam gua. Jalan kaki masuk lorong Gua sampai tiba di pos 2. Dari pos 2, baru turun lagi sekitar 20 meter vertikal untuk sampai di \"menu alam utama\" luweng jaran.\n\nBaru dua kali masuk luweng jaran yang begitu luar biasa indahnya dan megah ornamennya. Semoga waktu masih berpihak untuk kembali explore ke luweng jaran...",
+        "time": "5 tahun lalu"
+      },
+      {
+        "author": "Danu Nur Wibawa",
+        "rating": 3,
+        "text": "Waduh tempatnya sudah tidak terawat lagi terasa merit, sepertinya goanya longsor cocok untuk tempat bertapa",
+        "time": "5 tahun lalu"
+      },
+      {
+        "author": "alvredooo",
+        "rating": 5,
+        "text": "terakhir kesini tahun 2016, waktu itu masih natural lingkungan entrance goa nya",
+        "time": "5 tahun lalu"
+      },
+      {
+        "author": "Madu Kembangrandu",
+        "rating": 5,
+        "text": "Pernah di sini",
+        "time": "2 tahun lalu"
+      },
+      {
+        "author": "Muhammad Nur Arifin",
+        "rating": 5,
+        "text": "Goa yang menawarkan keindahan ornamen juga pengalaman petualangan yang komplit dengan lorong goa vertikal juga horizontal",
+        "time": "9 tahun lalu"
+      },
+      {
+        "author": "farid alvito",
+        "rating": 5,
+        "text": "Goa bawah tanah terpanjang. Ada aliran sungai bwh tanah",
+        "time": "9 tahun lalu"
+      },
+      {
+        "author": "Umar Al kufa",
+        "rating": 5,
+        "text": "Sip... luar biasa kebesaran tuhan",
+        "time": "7 tahun lalu"
+      },
+      {
+        "author": "Nuruz Zahiroh",
+        "rating": 4,
+        "text": "Sy g masuk",
+        "time": "8 tahun lalu"
+      }
+    ]
+  },
+  "ChIJZ79u_NtheS4RMdpV_OKZaXE": {
+    "matched": "RSUD dr. Darsono Pacitan",
+    "address": "Jl. Jend. A. Yani No.51, Krajan, Pacitan, Kec. Pacitan, Kabupaten Pacitan, Jawa Timur 63511, Indonesia",
+    "rating": 4.3,
+    "total": 1604,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJZ79u_NtheS4RMdpV_OKZaXE",
+    "dataId": "0x2e7961dbfc6ebf67:0x716999e2fc55da31",
+    "reviews": [
+      {
+        "author": "yekti sari",
+        "rating": 3,
+        "text": "VVIP RSUD\nPelayanan oke\nFasilitas oke\nWifi lancar\nKamar mandi pasien dan penunggu terpisah\nAC dingin\nLampu terang\nTV oke\nMau Netflix, youtube bisa\nKulkas oke\nWastafel lancar\nTapi....\nTombol untuk memanggil perawat rusak jadi harus lewat WA\nVVIP ada dilantai 1 tapi nurse station ada di lantai 2\nWallpaper tembok mengelupas\nLangit2 seperti ada bekas genangan air",
+        "time": "sebulan lalu"
+      },
+      {
+        "author": "Wahyu Fyta",
+        "rating": 5,
+        "text": "Pertama kali ke poli bedah lanjut tindakan operasi di keesokan hari nya. Alhamdulillah mulai dr proses pendaftaran, masuk di poli, masuk kamar, tindakan sebelum dan sesudah operasi berjalan dengan lancar, dilayani dgn baik oleh staf karyawan, perawat, dokter serta yg lain nya. Semoga RSUD dr Darsono semakin berkembang lebih baik dalam pelayanan kesehatan untuk masyarakat.",
+        "time": "5 bulan lalu"
+      },
+      {
+        "author": "Kusmita Sari",
+        "rating": 1,
+        "text": "Kepada rsud dr darsono yang terhormat, pada hari senin tgl 3 agustus 2026, pelayanan poli psikiatri sampai dengan setengah 11 siang belum dibuka sesi sama sekali.\nMohon untuk efisiensi waktu dalam pelayanannya.\nTerimakasih",
+        "time": "3 bulan lalu"
+      },
+      {
+        "author": "Pawestri Yunianto",
+        "rating": 5,
+        "text": "Pelayanan sangat memuaskan,,pasien dsni diruang bugenvil 2 ditangani oleh dokter maupun suster yg sngt profesional dan berkompeten dibidangnya,,dokter dan suster yg ramah membuat kami pasien menjadi tenang dan nyaman..",
+        "time": "2 bulan lalu"
+      },
+      {
+        "author": "wullan dhikaa",
+        "rating": 5,
+        "text": "Pelayanannya sangat baik dan memuaskan. Dokter dan perawatnya ramah, sabar, serta sangat membantu. Fasilitasnya di ruang soka juga cukup lengkap dan suasananya nyaman. Terima kasih untuk seluruh tenaga medis dan staf RSUD dr. Darsono Pacitan atas pelayanan yang diberikan. Semoga semakin baik dan sukses selalu. ❤️",
+        "time": "3 hari lalu"
+      },
+      {
+        "author": "SAMSUL NUGROHO",
+        "rating": 5,
+        "text": "alhamdulilah pelayanan terbaik dan nyaman bagi pasien",
+        "time": "4 hari lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:53:22.172Z"
+  },
+  "ChIJg4xyRN9heS4Rz6d2kZqqRJI": {
+    "matched": "RUMAH SAKIT UMUM AGUNG MULIA PACITAN",
+    "address": "Jl. Sasuit Tubun No. 25 Sidoharjo, Jambu, Bangunsari, Kec. Pacitan, Kabupaten Pacitan, Jawa Timur 63514, Indonesia",
+    "rating": 4.8,
+    "total": 1652,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJg4xyRN9heS4Rz6d2kZqqRJI",
+    "dataId": "0x2e7961df44728c83:0x9244aa9a9176a7cf",
+    "reviews": [
+      {
+        "author": "Yonik Wentar Yanuar",
+        "rating": 5,
+        "text": "MasyaAllah sekali pelayanannya sungguh bagus luar biasa, memuaskan dan tim medisnya sangat ramah. Menu masakan juga enak-enak. Kamar inapnya dan kamar mandinya luar biasa tidak seperti di RS tapi seperti di hotel. Walaupun amit-amit jangan sampai balik lagi ke sini karena sakit sangatlah tidak mengenakan.\nMasukan saja untuk parkir bisa dibuat kartu parkir untuk membedakan antara kendaraan pengunjung dan kendaraan pendamping pasien. Karena kalau tidak dibedakan kendaraan pendamping pasien bisa bayar parkir berulang-ulang dalam 1 hari karena keluar masuk RS untuk mengambil barang di rumah.",
+        "time": "7 bulan lalu"
+      },
+      {
+        "author": "sri utami",
+        "rating": 5,
+        "text": "Dari awal pemeriksaan sgt bagus, semua petugasnya ramah, gercep,tindakannya profesional dan pastinya ruangan rawat inapnya bersih dan nyaman., makanannya enak😊\nTerimakasih atas pelayanannya yg sgt memuaskan♥️",
+        "time": "5 bulan lalu"
+      },
+      {
+        "author": "Titis Dyah Ayuningrum",
+        "rating": 5,
+        "text": "RSU agung mulia ini selama beberapa kali anak saya opname di sini , tempatnya nyaman , bersih , fasilitasnya juga bagus . yang paling the best sih pelayanannya\nNggak ada yang judes . mau perawat , cleaning service ataupun bagian konsumsi , semua melayani dengan senyuman , padahal anak saya adalah pasien BPJS , pernah saya ada keluhan , keluarga pasien sebelah sangat mengganggu , hari itu juga nggak nunggu lama sama perawat nya di anjurkan pindah ruangan , dan alhamdulillah anak saya bisa tidur nyenyak .\nSemoga selalu di pertahankan pelayanan terbaiknya RSU agung mulia pacitan ♥️♥️♥️",
+        "time": "3 minggu lalu"
+      },
+      {
+        "author": "Rati Cokrokembang",
+        "rating": 5,
+        "text": "Alhmdulillah pelayanan di dr agung mulai dari klining, perawat, dokter, dan setap setiap lain nya sangat bagus dan sangat memuas kn  trima kasih dr agung, pertahan kan pelayanan yg sangat sabar ini",
+        "time": "seminggu lalu"
+      },
+      {
+        "author": "Ana Setyawati",
+        "rating": 5,
+        "text": "𝑃𝑒𝑙𝑎𝑦𝑎𝑛𝑎𝑛 𝑚𝑒𝑚𝑢𝑎𝑠𝑘𝑎𝑛",
+        "time": "7 menit lalu"
+      },
+      {
+        "author": "Jemawan Ndelek",
+        "rating": 5,
+        "text": "Yaman pelayanan bagus",
+        "time": "3 hari lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:53:23.839Z"
+  },
+  "ChIJj0kCnbNheS4RBJqdlwxGLpU": {
+    "matched": "Rumah Sakit Umum Medical Mandiri Pacitan",
+    "address": "Jl, Suruhan, Sirnoboyo, Kec. Pacitan, Kabupaten Pacitan, Jawa Timur 63518, Indonesia",
+    "rating": 4.7,
+    "total": 1071,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJj0kCnbNheS4RBJqdlwxGLpU",
+    "dataId": "0x2e7961b39d02498f:0x952e460c979d9a04",
+    "reviews": [
+      {
+        "author": "ALFARIZI RESTU",
+        "rating": 5,
+        "text": "Pelayanan sangat memuaskan semoga kedepannya lebih bagus lagi.... Terima kasih medical mandiri terutama dr warkim",
+        "time": "2 minggu lalu"
+      },
+      {
+        "author": "linda setiyani",
+        "rating": 5,
+        "text": "Pelayanan sangar memuaskan,perawat sangat ramah,sangat bagus 🙏",
+        "time": "3 minggu lalu"
+      },
+      {
+        "author": "Ayudy Pratama",
+        "rating": 5,
+        "text": "Pelayanan bagus, menjelaskan informasi dg baik respon sangat bagus...",
+        "time": "2 minggu lalu"
+      },
+      {
+        "author": "Katwan barean",
+        "rating": 5,
+        "text": "Pelayanan sangat bagus, perawat sopan dan ramah",
+        "time": "sebulan lalu"
+      },
+      {
+        "author": "Estu W",
+        "rating": 5,
+        "text": "pelayanan bagus sopan dan ramah mohon untuk selalu di pertahankan",
+        "time": "seminggu lalu"
+      },
+      {
+        "author": "bambang sulistiyono",
+        "rating": 5,
+        "text": "Pelayanan baik mohon dipertahankan",
+        "time": "2 minggu lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:53:26.125Z"
+  },
+  "ChIJbTsgmafQey4Rr_v2Vd0rgBs": {
+    "matched": "Puskesmas Donorojo",
+    "address": "WX5M+3H3, Jl. Kalak-Punung, Druju, Donorojo, Kec. Donorojo, Kabupaten Pacitan, Jawa Timur 63554, Indonesia",
+    "rating": 4.2,
+    "total": 112,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJbTsgmafQey4Rr_v2Vd0rgBs",
+    "dataId": "0x2e7bd0a799203b6d:0x1b802bdd55f6fbaf",
+    "reviews": [
+      {
+        "author": "Argga Kawulo alit",
+        "rating": 3,
+        "text": "Untuk pelayanan si memuaskan,tapi sayangnya untuk kebersihannya kurang,terutama dibagian tempat bermain anak,waktu saya sedang antri untuk imunisasi,saya sedang menyusui disebelah tempat bermain anak anak, masyallah debunya banyak banget dan kotor sekali apalagi gordengnya bau banget.mohon ditingkatkan kebersihannya dibagian itu,soalnya kan itu buat anak2 ya, apalagi pas jadwal imunisasi ada anak2 main2 disitu.",
+        "time": "sebulan lalu"
+      },
+      {
+        "author": "IKSAN AKHIRUL",
+        "rating": 5,
+        "text": "Fasilitas dan sarana prasarana semakin baik,\nPelayanan semakin optimal..terima kasih\nTeruslah berbenah",
+        "time": "setahun lalu"
+      },
+      {
+        "author": "lia saputrie",
+        "rating": 1,
+        "text": "Mohon di tingkatkan kembali untuk pelayanannya .... untuk para petugasnya lebih ramah dan sopan  jangan judes² sebagai pelayanan kesehatan . Dampingi dengan sopan jika ada pasien kebingungan dengan prosedur yang berlaku jangan kaku kaku nggih bu 🙏 pelayananmu lebih berharga dari pada pangkatmu bekerja 🙏",
+        "time": "7 bulan lalu"
+      },
+      {
+        "author": "Uut Fendianto",
+        "rating": 1,
+        "text": "Kualitas pelayanan buruk, tidak ramah, tolong di evaluasi lagi khusushya bagian pendaftaran, atau kalo bisa di ganti saja orang nya",
+        "time": "9 bulan lalu"
+      },
+      {
+        "author": "Retno Trilasmini",
+        "rating": 5,
+        "text": "Terima kasih puskesmas Donorojo, pelayanannya bagus, ramah",
+        "time": "2 minggu lalu"
+      },
+      {
+        "author": "Etrizaldi Etri",
+        "rating": 5,
+        "text": "Trima kasih atas pelayanannya",
+        "time": "sebulan lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:53:30.793Z"
+  },
+  "ChIJbR__RnjZey4RDf0r71wmJLs": {
+    "matched": "Puskesmas Punung",
+    "address": "Jl. Pacitan-Solo, Margorejo, Punung, Kec. Punung, Kabupaten Pacitan, Jawa Timur 63553, Indonesia",
+    "rating": 4.1,
+    "total": 68,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJbR__RnjZey4RDf0r71wmJLs",
+    "dataId": "0x2e7bd97846ff1f6d:0xbb24265cef2bfd0d",
+    "reviews": [
+      {
+        "author": "Siti Qomariyah",
+        "rating": 5,
+        "text": "Petugasnya ramah-ramah...mampir ke Puskesmas Punung pas perjalanan ke Solo karena tiba2 pusing berputar..\nSaat itu pengunjung sudah terlihat lengang karena saya kesana sudah siang...\nRuang tunggu nyaman, luas dan bersih...\nPelayanan ga ribet...waktu nunggu panggilan dokter juga cepet, tarif berhubung saya pengguna BPJS jadi gratis tanpa tambahan biaya apapun...\nTerimakasih Puskesmas Punung...",
+        "time": "2 bulan lalu"
+      },
+      {
+        "author": "Lenaa aesg",
+        "rating": 5,
+        "text": "pelayanannya baik dan satset, petugas nya jg ramah, farmasi menjelaskan obatnya dengan jelas, dokternya jg menjelaskan jawaban dari keluhan dgn baik",
+        "time": "3 bulan lalu"
+      },
+      {
+        "author": "Asep Valdi",
+        "rating": 1,
+        "text": "Sangat sangat burukk, antri dari jam 7-10 belum dapat obat, pelayanan nya dilama lama in , pemakai bpjs disepelein",
+        "time": "3 bulan lalu"
+      },
+      {
+        "author": "Kristian anjar Anjar",
+        "rating": 5,
+        "text": "Terima kasih sudah di bantu pengabilan obat rutin  mbah buyut saya jadi tidak jauh jauh ke pacitan",
+        "time": "3 bulan lalu"
+      },
+      {
+        "author": "Apotek Pink",
+        "rating": 5,
+        "text": "Memberikan pelayanan yang terbaik ❤️",
+        "time": "3 bulan lalu"
+      },
+      {
+        "author": "widy kunyati",
+        "rating": 5,
+        "text": "puas,baik",
+        "time": "3 bulan lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:53:32.620Z"
+  },
+  "ChIJF7g0O9XYey4Ru7fHzAE7rac": {
+    "matched": "Puskesmas Pringkuku",
+    "address": "Jl. Pacitan Donorojo, Bulu, Ngadirejan, Kec. Pringkuku, Kabupaten Pacitan, Jawa Timur 63552, Indonesia",
+    "rating": 4.5,
+    "total": 27,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJF7g0O9XYey4Ru7fHzAE7rac",
+    "dataId": "0x2e7bd8d53b34b817:0xa7ad3b01ccc7b7bb",
+    "reviews": [
+      {
+        "author": "Fitria Nuraini",
+        "rating": 5,
+        "text": "kalau lagi sakit pasti berobat kesini, pelayanannya ramah, satset, tempatnya juga bersih luas, pokoknya nyaman buat para pasien yang sedang berobat kesana 👍🏻👍🏻",
+        "time": "3 bulan lalu"
+      },
+      {
+        "author": "Jumiatin Tin",
+        "rating": 5,
+        "text": "Selalu rutin cek kesehatan disini,  tempatnya nyaman, bersih juga, pelayanannya ramah poll, dan programnya prolanis sangat bermanfaat, sipp pollll 😇👍",
+        "time": "3 bulan lalu"
+      },
+      {
+        "author": "Alifia Salsabila",
+        "rating": 5,
+        "text": "Mengurus surat sehat di puskesmas pringkuku pelyanannya cepat, petugas kesehatannya ramah2 padahal antri nya pas banyak tp tetap profesional",
+        "time": "4 bulan lalu"
+      },
+      {
+        "author": "Didi Syahputra",
+        "rating": 2,
+        "text": "Dari anak hamil sampai bolak balik imunisasi,,udah selesai 2 tahun nih, tetep aja dibagian reservasi lama bgt, bisa pake komputer GK sih yang kerja, bener lama bgt,,mana mukanya cuek2 judes lagi,, dokternya ada yg baik juga ngomong juga baik gitu, tp pas cuma dokter jaga bysa ya ampun,, kyak cuma ala kadarnya aja loh,, kecewa bener dah,, padahal masyarakat pengen dapet fasilitas kesehatan yg nyaman dan murah tp gak memuaskan, dan lagi di toilet depat laboratorium itu wastafel mati, udah lama GK dibenerin2 kenapa lagi. Cuma keliatan mewah bersih dari depan doang, soal pelayanan kurang bgt sih menurut ku.",
+        "time": "8 bulan lalu"
+      },
+      {
+        "author": "agit fatkhurrozi",
+        "rating": 5,
+        "text": "Terimakasih layanannya,,,bintang 5",
+        "time": "4 bulan lalu"
+      },
+      {
+        "author": "Erna Ekawati",
+        "rating": 5,
+        "text": "Datang mengantar saudara berobat, puskesmas luas dan bersih pelayanan juga ramah",
+        "time": "2 tahun lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:53:34.454Z"
+  },
+  "ChIJKR7YqpE5ei4R1_t9pkYn8Jc": {
+    "matched": "Puskesmas Ngadirojo",
+    "address": "Jl. Lorok - Pacitan, Kutukan, Cokrokembang, Kec. Ngadirojo, Kabupaten Pacitan, Jawa Timur 57561, Indonesia",
+    "rating": 4.5,
+    "total": 319,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJKR7YqpE5ei4R1_t9pkYn8Jc",
+    "dataId": "0x2e7a3991aad81e29:0x97f02746a67dfbd7",
+    "reviews": [
+      {
+        "author": "Nanda Aurelliaa",
+        "rating": 1,
+        "text": "dearr ur nurse, kalau udah penuh ngomong aja ngga usah ngomong yang ngga pantes buat pasien, padahal saya keluarga saya ingin berobat karena sudah urgent tapi malah ke kaka tenaga kesehatan ini yang meja nya di depan katanya penuh mama saya sudah nangis karena ngga tahan tapu cuman cek darah dan di suruh rujuk, saya kira pakai ambulance dari puskesmas ini ternyata tidak(mungkin ada alasan di balik iti semua) sebenernya it's okei aja tapi bisa ngga yaa ngomong yang baik meskipun anda dan rekan kerja anda ngomong di belakang bakal kedengeran punya kuping btw, mohon ya jangan suka ngomongin pasien di belakang kalau bisa di depan nya aja(wong kok ra mboiss ngono) 😜😹",
+        "time": "2 bulan lalu"
+      },
+      {
+        "author": "Yulia Galang",
+        "rating": 5,
+        "text": "Pelayanan di UGD puskesmas Ngadirojo dan rawat inapnya sangat memuaskan semoga ibu perawat sehat dan sukses",
+        "time": "2 bulan lalu"
+      },
+      {
+        "author": "Wonodadi Wetan",
+        "rating": 5,
+        "text": "Terima kasih atas kesigapan tenaga medis Puskesmas Ngadirojo,, kasus penderita leptospirosis, dgn cepat ditangani, setelah hasil lab keluar langsung rujuk RSUD, kondisi pasien sudah bengkak, Jumat masuk Puskesmas, Alhamdulillah hari ini Minggu pasien sudah pulang  dr RSUD Dr. Darsono, dgn kondisi sehat,,",
+        "time": "5 bulan lalu"
+      },
+      {
+        "author": "Pantriagung",
+        "rating": 5,
+        "text": "Terimakasih atas pelayanan di Puskesmas Ngadirojo pelayanan baik, cepat, Nakes dan staff profesional dan berkompeten, ruangan bersih dan terawat. Pertahankan kepuasan pasien.",
+        "time": "6 bulan lalu"
+      },
+      {
+        "author": "fitri riyani",
+        "rating": 2,
+        "text": "Respon time pelayanan ok. Petugas ramah.\nSatu hal yg membuat saya geleng \" kepala\nApakah puskesmas ini melaksanakan akreditasi??\nPPI, SKP payah.... Berharap saja pasien tidak ada infeksi nosokomial",
+        "time": "3 hari lalu"
+      },
+      {
+        "author": "Giran Giran",
+        "rating": 5,
+        "text": "Pelayanan bagus, ramah ramah",
+        "time": "3 minggu lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:53:41.882Z"
+  },
+  "ChIJVVVVFaVheS4RMSMQbXspGHw": {
+    "matched": "Puskesmas Pacitan",
+    "address": "Duduhan, Mentoro, Kec. Pacitan, Kabupaten Pacitan, Jawa Timur 63518, Indonesia",
+    "rating": 4.2,
+    "total": 92,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJVVVVFaVheS4RMSMQbXspGHw",
+    "dataId": "0x2e7961a515555555:0x7c18297b6d102331",
+    "reviews": [
+      {
+        "author": "sego goreng",
+        "rating": 3,
+        "text": "lama banget liat di google jam buka 07.30 sampe sini jam 07.38 belum buka sampe jam 07.47 but pelayanan bagus sih ramah baik",
+        "time": "sebulan lalu"
+      },
+      {
+        "author": "Avista Putri",
+        "rating": 5,
+        "text": "Pelayanannya josjis, buat surat rujukan baru dateng ngga sampe 15 menit sudah jadi, mantap sih",
+        "time": "6 hari lalu"
+      },
+      {
+        "author": "Sczechny",
+        "rating": 1,
+        "text": "Antri buruk sekali, pelayanan buruk. Di poli gigi diutamakan untuk pasien yang cabut gigi, sementara pasien yang tidak cabut gigi harus menunggu lama sekali, antri dari jam 9 sampai jam 12 belum diperiksa sama sekali. Sementara pasien yang baru datang dan ingin cabut gigi langsung didahulukan. Tenaga medisnya kurang sekali ini, perlu evaluasi dan perbaikan pelayanan. Tidak MENGHARGAI PASIEN yang sudah menunggu lama berjam-jam. Menunggu sangat lama sekali, tambah tenaga medisnya lah. Waktu pasien terbuang sia sia disini, gak menghormati pasien sama sekali.",
+        "time": "10 bulan lalu"
+      },
+      {
+        "author": "Shinta Dee",
+        "rating": 5,
+        "text": "Pelayanan di Poli Gigi Puskesmas Pacitan sangat memuaskan. Saya ditangani oleh drg. Suprapti yang ramah, sabar, dan profesional. Proses pencabutan gigi berjalan dengan sangat baik, bahkan hampir tidak terasa sakit sama sekali sehingga membuat saya merasa lebih tenang. Terima kasih kepada drg. Suprapti dan seluruh petugas Poli Gigi Puskesmas Pacitan atas pelayanan yang cepat, nyaman, dan berkualitas. Sangat direkomendasikan bagi yang membutuhkan perawatan gigi.",
+        "time": "4 bulan lalu"
+      },
+      {
+        "author": "Oon Mulyo",
+        "rating": 5,
+        "text": "Pelayanan memuaskan, petugasnya ramah ramah",
+        "time": "sebulan lalu"
+      },
+      {
+        "author": "mulyono wae",
+        "rating": 5,
+        "text": "Pelayanannya sangat memuaskan, petugasnya profesional dan ramah, tempatnya juga rapi dan bersih",
+        "time": "sebulan lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:53:43.969Z"
+  },
+  "ChIJm6pkfoRheS4RbFf4OalcghU": {
+    "matched": "Apotek K-24 Basuki Rahmad Pacitan",
+    "address": "Jl. Basuki Rahmat, RT.05/RW.02, Gemulung, Tanjungsari, Kec. Pacitan, Kabupaten Pacitan, Jawa Timur 63518, Indonesia",
+    "rating": 4.8,
+    "total": 44,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJm6pkfoRheS4RbFf4OalcghU",
+    "dataId": "0x2e7961847e64aa9b:0x15825ca939f8576c",
+    "reviews": [
+      {
+        "author": "Ivania Ayu Puspitasari",
+        "rating": 5,
+        "text": "Apotek K-24 akhirnya ada di Pacitan. Obat-obatan dan alat-alat kesehatan yang tersedia lengkap. Apoteker profesional dan ramah kepada pelanggan. Tempatnya cukup luas, ruangannya dingin enak. Semoga sukses selalu K-24.",
+        "time": "2 tahun lalu"
+      },
+      {
+        "author": "Didid Eka Wahyudi",
+        "rating": 5,
+        "text": "jam 1 malam obatnya ketinggalan dijogja, muter muter gak dapat, cari dimap, alhamdulillah ada k24 dipacitan langsung wa dan respon cepat. tanya prodak dan harga, sempet kaget kok murah beda hampir jauh sama lainnya. akirnya langsung dateng dan dibeli....cukup membantu hadirnya k24. terimakasih",
+        "time": "10 bulan lalu"
+      },
+      {
+        "author": "Weni Promkes",
+        "rating": 5,
+        "text": "Obat dan alkes lengkap. Stock susu juga lengkap. Admin wa fast respon. Selalu langganan beli di sini.",
+        "time": "7 bulan lalu"
+      },
+      {
+        "author": "Afthon Ilman Huda",
+        "rating": 5,
+        "text": "Solusi untuk masyarakat yg jauh dari Pacitan, bisa nyariin obat untuk bapak ibu di rumah, semoga stock obatnya semakin lengkap ya.",
+        "time": "8 bulan lalu"
+      },
+      {
+        "author": "Gio Pio",
+        "rating": 5,
+        "text": "Belle gamme et ouvert 24/24",
+        "time": "sebulan lalu"
+      },
+      {
+        "author": "Pradipta Wibowo",
+        "rating": 5,
+        "text": "Tempatnya bersih nyaman dan buka 24 jam",
+        "time": "4 bulan lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:53:48.516Z"
+  },
+  "ChIJ_____37fey4RHt6Y7XcNsv8": {
+    "matched": "Apotek “Cuwik Farma”",
+    "address": "Q3VW+P22, Jl. Gatot Subroto, RT.03/RW.07, Ngampel, Ploso, Kec. Pacitan, Kabupaten Pacitan, Jawa Timur 63515, Indonesia",
+    "rating": 4.8,
+    "total": 29,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJ_____37fey4RHt6Y7XcNsv8",
+    "dataId": "0x2e7bdf7effffffff:0xffb20d77ed98de1e",
+    "reviews": [
+      {
+        "author": "Rafiq Arifin",
+        "rating": 5,
+        "text": "Apotik yg buka 24 jam d wilayah kota pacitan",
+        "time": "3 tahun lalu"
+      },
+      {
+        "author": "monitor jadul",
+        "rating": 5,
+        "text": "Apotek 24 jam. Persediaan obat lengkap. Mulai yg murmer, sampai yg mahal",
+        "time": "setahun lalu"
+      },
+      {
+        "author": "Tiara Anggun Nilam Cahya",
+        "rating": 5,
+        "text": "ramah lengkap murah 24jam",
+        "time": "5 bulan lalu"
+      },
+      {
+        "author": "creative channel",
+        "rating": 5,
+        "text": "Satu satunya apotik yang buka 24 jam di kota pacitan.\nBagi siapa saja yg membutuhkan pertolongan obat obatan mendadak langsung datang ke apotek ini.\nPelayanan cepat\nPegawai ramah\nStok komplit\nHarga bersaing",
+        "time": "6 tahun lalu"
+      },
+      {
+        "author": "wahyu aji prasetyo",
+        "rating": 5,
+        "text": "Apoteknya lengkap",
+        "time": "sebulan lalu"
+      },
+      {
+        "author": "SAPU JAGAT",
+        "rating": 5,
+        "text": "Pelayanannya baik",
+        "time": "8 bulan lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:53:53.527Z"
+  },
+  "ChIJq_H58tZheS4RVt68nmuiI1s": {
+    "matched": "SPBU Pertamina 54.635.01 Ploso",
+    "address": "Jl. Gatot Subroto No.80, Ngampel, Ploso, Kec. Pacitan, Kabupaten Pacitan, Jawa Timur 63515, Indonesia",
+    "rating": 3.9,
+    "total": 525,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJq_H58tZheS4RVt68nmuiI1s",
+    "dataId": "0x2e7961d6f2f9f1ab:0x5b23a26b9ebcde56",
+    "reviews": [
+      {
+        "author": "endah kurnia",
+        "rating": 4,
+        "text": "Secara keseluruhan pelayanan sudah cukup okey...fasilitas lengkap lebih ditingkatkan lagi yaaa biar lebih keren...🥰🥰🥰🥰 Jaga kebersihan dilingkungan mushola dan toilet",
+        "time": "seminggu lalu"
+      },
+      {
+        "author": "Nur Yani",
+        "rating": 1,
+        "text": "Dua kali ngisi BBM uang kembalian selalu kurang trus,malam ini total e 24 ribu saya bayar 100 rbu kembalian e cuma 64 ribu",
+        "time": "sebulan lalu"
+      },
+      {
+        "author": "Bagas iqbal",
+        "rating": 1,
+        "text": "SPBU paling buruk yng pernh kutemui, tiap isi BBM kalau ada kelebihan seribu-dua ribu gak pernh di kasih kembalian, dan ternyta tak baca ulasannya kbnykan emng sprti itu, ini gimna pihak pertamina dari dulu gak ada pembenahan pda SPBU ini , miris",
+        "time": "3 bulan lalu"
+      },
+      {
+        "author": "andri pratama",
+        "rating": 5,
+        "text": "Pelayanan nya bagus sudah bisa pembayaran nontunai",
+        "time": "3 bulan lalu"
+      },
+      {
+        "author": "Yahman Edi Suprapto",
+        "rating": 5,
+        "text": "Pelayanan bagus, vasilitas bersih.",
+        "time": "seminggu lalu"
+      },
+      {
+        "author": "Arjuna aditya Pratama",
+        "rating": 5,
+        "text": "Mushola bersih dan wangi.",
+        "time": "sebulan lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:53:58.005Z"
+  },
+  "ChIJgeZpgbxheS4Re2aVhXkR9hk": {
+    "matched": "SPBU Pertamina 54.635.03 Mentoro Pacitan",
+    "address": "Jalan Pacitan - Trenggalek, Duduhan, Mentoro, Kec. Pacitan, Kabupaten Pacitan, Jawa Timur 63518, Indonesia",
+    "rating": 3.8,
+    "total": 260,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJgeZpgbxheS4Re2aVhXkR9hk",
+    "dataId": "0x2e7961bc8169e681:0x19f611798595667b",
+    "reviews": [
+      {
+        "author": "Wahyu Ayuningtyas",
+        "rating": 2,
+        "text": "Jam siang gini shift 1 mesin 1 orang, antrian jadi panjang mengular, belum banyak antrian yg isi jerigen-an bikin makin parah antrian panjang mengular. Besar harapan untuk manajemen di perbaiki",
+        "time": "3 bulan lalu"
+      },
+      {
+        "author": "Ahmadaditya Khusus",
+        "rating": 1,
+        "text": "Mohon untuk PT Pertamina ini SPBU di cek tentang pelayanan nya, ini siang hari tidak ada petugas nya sama sekali",
+        "time": "2 bulan lalu"
+      },
+      {
+        "author": "Dian Alimah",
+        "rating": 1,
+        "text": "halo kak selamat siang. apakah ada pihak yang bisa dihubungi sepertinya ada yang memanfaatkan barcode kendaraan saya. atau perlu saya laporkan call center. karena didata tertulis spbunya 5463503.mohon arahanya",
+        "time": "4 minggu lalu"
+      },
+      {
+        "author": "Syafii Syafii",
+        "rating": 1,
+        "text": "untuk petugas spbu, ataupun owner spbu kalian pakai barcode saya untuk mngisi mobil lain hati hati mas, saya rugi mau ngisi solar saya ndak bisa palagi makeknya ngga wajar 87 liter.. bagaimana tanggung jawabnya..?",
+        "time": "4 bulan lalu"
+      },
+      {
+        "author": "Tejhe_Oke",
+        "rating": 5,
+        "text": "Padattt",
+        "time": "Diedit 2 bulan lalu"
+      },
+      {
+        "author": "Wanti One",
+        "rating": 1,
+        "text": "pelayanan sangat-sangat buruk!!",
+        "time": "4 bulan lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:54:02.077Z"
+  },
+  "ChIJ3y9s3HbZey4RlPl92VVI2Io": {
+    "matched": "SPBU Pertamina 54.635.05 Punung",
+    "address": "Kebon, Punung, Kec. Punung, Kabupaten Pacitan, Jawa Timur 63553, Indonesia",
+    "rating": 4.3,
+    "total": 627,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJ3y9s3HbZey4RlPl92VVI2Io",
+    "dataId": "0x2e7bd976dc6c2fdf:0x8ad84855d97df994",
+    "reviews": [
+      {
+        "author": "Chesararum Pradita",
+        "rating": 5,
+        "text": "Tempat luas. Antri masih masuk akal. Toilet bersih ada indomaretnya. Mushola bersih nyaman wangi. Recomended untuk rest area atau sekedar ndomblong ning ngarep indomaret.",
+        "time": "5 bulan lalu"
+      },
+      {
+        "author": "Riza Afsari",
+        "rating": 1,
+        "text": "EDIT ULASAN MENANGGAPI JAWABAN ADMIN. Kecewa berat dengan SPBU Punung karena lebih memprioritaskan PEMBELI  PERTALITE DIBANDINGKAN PEMBELI PERTAMAX (tidak sesuai aturan yg berlaku)\nkronologi: Sekitar pukul 18.00 (25/6/2026) Setiap mengisi Pertamax UNTUK MOTOR saya selalu mengarah ke antrian paling UJUNG KARENA TERLIHAT BANYAK MOTOR ANTRINYA DI SITU DAN ADA TULISAN PERTAMAX + PERTALITE. Saya taunya yang Pertamax red carpet cuma boleh buat mobil KARENA SIMBOL/TANDANYA TERNYATA ADA DI LANTAI DAN TIDAK TERLIHAT KARENA PENGENDARA MELIHAT KE DEPAN BUKAN KE BAWAH. DAN APA MAKSUDNYA PENGISIAN PERTAMAX DAN PERTALITE DIJADIKAN 1 ANTRIAN TAPI PERTAMAX TIDAK BOLEH NGISI DULUAN?? Kalo gak boleh mending dipisah aja jadi yg paling ujung CUMA BUAT ANTRIAN PERTALITE UNTUK MOTOR. BIAR GAK BIKIN BINGUNG KONSUMEN",
+        "time": "Diedit 4 bulan lalu"
+      },
+      {
+        "author": "Hapsari Ika",
+        "rating": 5,
+        "text": "Tempat yg biasa jadi tujuan sholat saat perjalanan jauh: mushola pom bensin, karena kadang kalau masjid ada yg dikunci atau mungkin masjidnya sedang ada acara jadi lebih suka cari pom bensin yg punya mushola.\n\nMushola di spbu ini bersih sekali, tersedia mukena dan sarung, ruangnya cukup untuk beberapa jamaah, langit-langit cukup tinggi jadi terasa luas, wangi pula. Toilet banyak dan ada pilihan toilet jongkoknya (bagi yg terbiasa pakai toilet jongkok sangat bahagia ketemu toilet jongkok di spbu 😁), bersih, air bersih juga, ada tempat untuk menggantung tas/barang bawaan. Wastafel dilengkapi ada cermin juga. Terimakasih.\n\nAda indomaretnya juga. Lengkap pol.\n\nSemoga selalu terjaga kebersihan dan kualitasnya. Semoga makin sukses.",
+        "time": "5 bulan lalu"
+      },
+      {
+        "author": "Petualang jarak dekat",
+        "rating": 5,
+        "text": "SPBU pertamina terbaik di pacitan menurut saya, lampunya terang, tolietnya bersih, ada minimarket dan tempat istirahat, serta berada di jalan provinsi",
+        "time": "3 bulan lalu"
+      },
+      {
+        "author": "Maurice 07",
+        "rating": 1,
+        "text": "maaf saya kasih rate ini dn sedikit menyampaikan, sya tdi bilang ingin mengisi 10.000 tetapi habisnya 21.000, tmn saya juga pernah ingin mengisi 20.000 tetapi totalnya 50.000 jdi kembali pulang untuk mengambil uang lebih dn pda akhirnya di sedot",
+        "time": "4 hari lalu"
+      },
+      {
+        "author": "A D K",
+        "rating": 5,
+        "text": "Tempatnya makin bagus dari saya masih kecil yang dulunya rest area nya kecil sekarang besar ada Indomaretnya rekomendasi buat teman teman yang habis touring dari Pacitan terus mau kembali ke arah Jawa Tengah, Jawa Barat dan sekitarnya. Untuk istirahat dan mengisi BBM di SPBU punung",
+        "time": "sebulan lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:54:04.801Z"
+  },
+  "ChIJl9ePso5deS4RM_3VO5NYPZI": {
+    "matched": "SPBU Pertamina 54.635.07 Soge",
+    "address": "Jl. Jalur lintas selatan, Soge, Sidomulyo, Kec. Ngadirojo, Kabupaten Pacitan, Jawa Timur 63511, Indonesia",
+    "rating": 4.3,
+    "total": 95,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJl9ePso5deS4RM_3VO5NYPZI",
+    "dataId": "0x2e795d8eb28fd797:0x923d58933bd5fd33",
+    "reviews": [
+      {
+        "author": "Raihanah Nismara",
+        "rating": 5,
+        "text": "(izin meninggalkan jejak)\ntempat nya bersih bgt, pelayanannya ramah, mba nya juga ke semua orng diajak ngobrol 😭 btw juga mkasi buat mas² nya krna sudah mau fotoin kami berdua wkwkw (maaf ya mengganggu waktunya)",
+        "time": "sebulan lalu"
+      },
+      {
+        "author": "Nanda Elfitra",
+        "rating": 5,
+        "text": "SPBU yang berseberangan langsung dengan pantai Soge. Bisa payment pakai card, tunai, QRIS. Fasilitas nya bersih semua seperti Mushola serta toiletnya pun ga bau",
+        "time": "2 bulan lalu"
+      },
+      {
+        "author": "Guide Local",
+        "rating": 5,
+        "text": "Pelayanan baik khas hospitality orang timur.\n\nBisa bayar pakai kartu, qris, ataupun cash.\n\nSaya mencoba dengan payment mypertamina dan bisa.\n\nPertamina dex tersedia, turbo tersedia.\nToilet bersih. Parkiran cukup luas. Air bersih tersedia.",
+        "time": "setahun lalu"
+      },
+      {
+        "author": "Wahyu Aji",
+        "rating": 1,
+        "text": "Pegawainya cuek, laki laki badan besar dan hitam, sangat tidak ramah, perlu di training lagi, atau di keluarkan saja. Tidak niat bekerja mending tidak usah bekerja",
+        "time": "seminggu lalu"
+      },
+      {
+        "author": "I A M",
+        "rating": 5,
+        "text": "depan pantai.. kren bget.. lmyan pnass..",
+        "time": "2 minggu lalu"
+      },
+      {
+        "author": "Service Elecktro Pak Gun gunawan",
+        "rating": 5,
+        "text": "SPBU bersih terawat dan pelayanan yang prima",
+        "time": "2 bulan lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:54:05.591Z"
+  },
+  "ChIJb5GQC05oeS4ROpXDM1BDA_8": {
+    "matched": "SPBU Pertamina 54.635.04",
+    "address": "Q8QG+R8V, Jl. Pacitan - Trenggalek, Lorok, Ngadirojo, Kec. Ngadirojo, Kabupaten Pacitan, Jawa Timur 63572, Indonesia",
+    "rating": 3.9,
+    "total": 308,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJb5GQC05oeS4ROpXDM1BDA_8",
+    "dataId": "0x2e79684e0b90916f:0xff03435033c3953a",
+    "reviews": [
+      {
+        "author": "Tarmuji Muzi",
+        "rating": 3,
+        "text": "SPBU itu merupakan singkatan dari Stasiun Pengisian Bahan Bakar Umum. SPBU memang memiliki peran penting untuk pengisian bahan bakar kendaraan. Pelayanan harap diperbaiki dan ditingkatkan, jangan hanya karena dibutuhkan lupa untuk menyapa pembeli. Antrian panjang sering terjadi disini",
+        "time": "4 tahun lalu"
+      },
+      {
+        "author": "Kok Kepo",
+        "rating": 1,
+        "text": "udah hampir 2 bulan tutup dg alasan menunggu kiriman bahan bakar, lagi pula spbu ini dr dulu sering dpt kasus sih jd wajar jika kiriman bahan bakar dibatasi atau mungkin emang udah habis masanya alias BANGKRUT😂",
+        "time": "7 bulan lalu"
+      },
+      {
+        "author": "Kurniasari Dwihadi",
+        "rating": 5,
+        "text": "Satu2nya SPBU yg ada dilorog.Berada dijalan raya lorog.Meskipun kecil namun sangat bermanfaat bagi masyarakat sekitar.Pelayanannya jg cukup bagus.",
+        "time": "8 tahun lalu"
+      },
+      {
+        "author": "Soffian “Soffian” A.W",
+        "rating": 3,
+        "text": "Meskipun tidak luas tp cukup membantu buat isi bbm krn SPBU satu2nya yg ada di Lorok",
+        "time": "8 tahun lalu"
+      },
+      {
+        "author": "tegar witop",
+        "rating": 3,
+        "text": "Manajemennya tolonglah sedikit renov gitu kaya pom di Pantai Soge, biar pelanggan juga nyaman",
+        "time": "8 bulan lalu"
+      },
+      {
+        "author": "Sigit Priyaatmaja",
+        "rating": 3,
+        "text": "Kadang harus ngalah sama yang bawa jirigen😑",
+        "time": "11 bulan lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:54:10.346Z"
+  },
+  "ChIJCQ0azpJheS4R6NXaYk_KpPI": {
+    "matched": "SPBU PERTAMINA NANGGUNGAN",
+    "address": "Jl. Tentara Pelajar No.36 Ds, Bulu, Nanggungan, Pacitan, Pacitan Regency, East Java 63518, Indonesia",
+    "rating": 3.8,
+    "total": 362,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJCQ0azpJheS4R6NXaYk_KpPI",
+    "dataId": "0x2e796192ce1a0d09:0xf2a4ca4f62dad5e8",
+    "reviews": [
+      {
+        "author": "Amanda Harianja",
+        "rating": 5,
+        "text": "Dibalik komentar buruk mengenai SPBU ini, jujur saya terkagum sama kebersihan kamar mandinya. Tolong owner/manajemen, naikin gaji abangnya yang bersihin ini. Baik puooool, cekatan dan ramah. Semoga abangnya selalu diberi kesehatan, Aminnnn",
+        "time": "6 bulan lalu"
+      },
+      {
+        "author": "Bagusbege",
+        "rating": 5,
+        "text": "Fasilitas lengkap, parkir luas, kamar mandi bersih, toilet duduk tersedia juga, bbm subsidi dan non subsidi",
+        "time": "6 bulan lalu"
+      },
+      {
+        "author": "Nis Wuryandari",
+        "rating": 1,
+        "text": "Montor saya beat, saya kalo ngepom nunggu 1 strip dan saya suka jalan-jalan, kalo pom di mana pun itu dari 1 strip sampe 5 strip harga 35 ini 43 gilaaaa korupsi nya banyak sekali perlu di audit",
+        "time": "2 minggu lalu"
+      },
+      {
+        "author": "Detektif Rasa",
+        "rating": 1,
+        "text": "Buset dah, padahal sering ngisi di pom ini ga ada masalah cuma hari ini aja isi pertalite sampai di tumpahin sampai ke lubang kontak padahal kondisi masih keluar bbm.\n\nKalau ga bisa memberikan pelayanan baik, gausah kerja pak. Dikira saya bayarnya pakai daun apa ya.",
+        "time": "2 bulan lalu"
+      },
+      {
+        "author": "monitor jadul",
+        "rating": 4,
+        "text": "Sekarang sudah berbenah menuju ke Pasti Pas",
+        "time": "Diedit sebulan lalu"
+      },
+      {
+        "author": "Bayu Rp",
+        "rating": 1,
+        "text": "buruk, operator tidak konfirmasi jika tidak dari nol, isi full udah luber masih aja dilanjutin",
+        "time": "sebulan lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:54:14.278Z"
+  },
+  "ChIJF35Rj-9heS4RwE8KGhQckT8": {
+    "matched": "MAJU BAN PACITAN (MASUKA TIRES)",
+    "address": "Jl. Manggribi No.33, Menadi, Kec. Pacitan, Kabupaten Pacitan, Jawa Timur 63516, Indonesia",
+    "rating": 4.9,
+    "total": 175,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJF35Rj-9heS4RwE8KGhQckT8",
+    "dataId": "0x2e7961ef8f517e17:0x3f911c141a0a4fc0",
+    "reviews": [
+      {
+        "author": "Andi",
+        "rating": 5,
+        "text": "Solusi ganti ban yg oke, pelayanannya baik, cepat ditangani, best price, good quality, ganti ban 4 pengerjaan kurang dari 1 jam\nBanyak promo & diskon",
+        "time": "7 bulan lalu"
+      },
+      {
+        "author": "Ardhaniaji “Daywalker”",
+        "rating": 5,
+        "text": "Bengkel per-ban-an dan sejenisnya yang profesional berstandar tinggi. Selalu ada diskon menarik. Hari ini alhamdulillah dapat diskon 17% dalam rangka HUT RI ke-80.",
+        "time": "setahun lalu"
+      },
+      {
+        "author": "Syaiful Arief",
+        "rating": 5,
+        "text": "Pelayananannya sangat memuaskan. Bengkel terbaik di Pacitan solutif, inovatif, kreatif dan hasilnya sangat baik. Rekomendasi. Terima kasih sudah dibantu tim work masuka tires pacitan.",
+        "time": "4 bulan lalu"
+      },
+      {
+        "author": "Didik Afrian",
+        "rating": 5,
+        "text": "dua kali ke sini, pelayanannya bagus. teknisinya ramah bisa diajak diskusi terkait permasalahan mobil. hasil pengerjaannya juga bagus",
+        "time": "setahun lalu"
+      },
+      {
+        "author": "Yhony Mahendra",
+        "rating": 5,
+        "text": "Ganti ban, servis kaki-kaki, spooring balancing, dan penanganan understeel lainnya masih cocok di sini. Saat ini juga bisa melayani ganti oli dan coolant (air radiator) juga.",
+        "time": "Diedit 5 hari lalu"
+      },
+      {
+        "author": "Didik Rianto",
+        "rating": 5,
+        "text": "Mantap pelayanan nya",
+        "time": "8 bulan lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:54:18.475Z"
+  },
+  "ChIJuXAXkLBheS4RGNOAqsF3VZ4": {
+    "matched": "Narto Ban",
+    "address": "Q4XG+W7M, Jl. Adi Sucipto, RT.07/RW.3, Bangsri, Mentoro, Kec. Pacitan, Kabupaten Pacitan, Jawa Timur 63518, Indonesia",
+    "rating": 4.5,
+    "total": 62,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJuXAXkLBheS4RGNOAqsF3VZ4",
+    "dataId": "0x2e7961b0901770b9:0x9e5577c1aa80d318",
+    "reviews": [
+      {
+        "author": "Wahyu Hadi ss",
+        "rating": 5,
+        "text": "Menjual berbagai macam ban, dari mobil kecil hingga truck besar, juga ban vulkanisiran. harga murah pelayansb memuaskan. melayani juga ganti oli dan spare part",
+        "time": "7 tahun lalu"
+      },
+      {
+        "author": "mujahid ramadan",
+        "rating": 5,
+        "text": "Harga lebih terjangkau dari sebelah. Pelayanan cepat dan bagus, karyawan ramah",
+        "time": "5 tahun lalu"
+      },
+      {
+        "author": "Awix Cakwi",
+        "rating": 3,
+        "text": "Harga ban ckup bersaing, cma kl ke situ pas jam makan siang, msti nunggu karyawannya makan siang dlu. Smestinya pelayanan toko gk sperti itu.",
+        "time": "3 tahun lalu"
+      },
+      {
+        "author": "Azr Must",
+        "rating": 5,
+        "text": "Puaaaas... Sukses juragan Narto👍👍👍",
+        "time": "4 tahun lalu"
+      },
+      {
+        "author": "Lukas Novianto",
+        "rating": 5,
+        "text": "Toko yang sangat lengkap, pelayanan oke prima.",
+        "time": "setahun lalu"
+      },
+      {
+        "author": "Ana Toserba",
+        "rating": 5,
+        "text": "Komplit harga bersaing",
+        "time": "setahun lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:54:20.104Z"
+  },
+  "ChIJaS54bBJheS4RKYtxiVZxwOM": {
+    "matched": "TAMBAL BAN MOBIL DAN MOTOR PAK JOKO",
+    "address": "Depan Praktek DR Harto, Kebonredi, Tanjungsari, Kec. Pacitan, Kabupaten Pacitan, Jawa Timur 63551, Indonesia",
+    "rating": 4.7,
+    "total": 10,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJaS54bBJheS4RKYtxiVZxwOM",
+    "dataId": "0x2e7961126c782e69:0xe3c0715689718b29",
+    "reviews": [
+      {
+        "author": "Muhamad Ramdan",
+        "rating": 5,
+        "text": "Pak joko baik dan tidak sombong ramah sekali\nSehat selalu pak Joko maturnuwun sudah di bantu",
+        "time": "8 bulan lalu"
+      },
+      {
+        "author": "Baihaki",
+        "rating": 5,
+        "text": "Bapaknya ramah,gercep, rekom bangett bengkel/tambal ban terdekat dari alun2 pacitan👍👍👍",
+        "time": "4 tahun lalu"
+      },
+      {
+        "author": "febri arizal",
+        "rating": 5,
+        "text": "Bapaknya ramah & baik banget",
+        "time": "4 tahun lalu"
+      },
+      {
+        "author": "Faizal Nurul Huda",
+        "rating": 5,
+        "text": "Mantab",
+        "time": "4 tahun lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:54:27.397Z"
+  },
+  "ChIJnYyfuVHfey4Rjyih_AxyCL0": {
+    "matched": "Pacitan Angin Energy",
+    "address": "Jaten, Sidoharjo, Kec. Pacitan, Kabupaten Pacitan, Jawa Timur 63514, Indonesia",
+    "rating": 4.3,
+    "total": 28,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJnYyfuVHfey4Rjyih_AxyCL0",
+    "dataId": "0x2e7bdf51b99f8c9d:0xbd08720cfca1288f",
+    "reviews": [
+      {
+        "author": "monitor jadul",
+        "rating": 1,
+        "text": "Tempatnya kotor, bau bangkai tikus. Ongkos tambal jg mahal. Tambal pres 1 ban xenia kena 70rb. Buset dah....",
+        "time": "setahun lalu"
+      },
+      {
+        "author": "qriyaniffaragasyanisl",
+        "rating": 5,
+        "text": "bengkel ban terbaik, murah n bergaransi, pelayanan memuaskan n tenaga ahli profesional. sedia ban truk baru dan bekas, buka 24 jam. tempat kotor? wajar kan bengkel, kasih kritik jelek n bintang 1? jangan ya pak ya...",
+        "time": "setahun lalu"
+      },
+      {
+        "author": "Taufan Sutrisno",
+        "rating": 5,
+        "text": "Mantab, 2x periksa ban bocor halus tidak terdeteksi.\nDi bengkel tambal ban ini langsung tau letak bocornya padahal hanya dengan melihat saja, tanpa direndam air. Gila, mantab bener tukang tambal bannya. 👍👍",
+        "time": "4 tahun lalu"
+      },
+      {
+        "author": "Wahyu Hadi ss",
+        "rating": 5,
+        "text": "Tambal ban 24 jam di kota pacitan, melayani tambal ban tubles, pres, impact baik mobil kecil maupun truck dan bus",
+        "time": "5 tahun lalu"
+      },
+      {
+        "author": "Edisuparlin Edisuparlin",
+        "rating": 5,
+        "text": "Pelayanan cepatt baguss murahh",
+        "time": "2 tahun lalu"
+      },
+      {
+        "author": "wikabnr",
+        "rating": 5,
+        "text": "Monggo merapat boskuh",
+        "time": "6 tahun lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:54:29.689Z"
+  },
+  "ChIJsYe3gbpheS4R4qBrp072ah8": {
+    "matched": "Gudang Ban Motor Pacitan",
+    "address": "R598+R84, Jl. Pacitan-Trenggalek, RT.02/RW.05, Pakis, Wonogondo, Kec. Kebonagung, Kabupaten Pacitan, Jawa Timur 63561, Indonesia",
+    "rating": 4.8,
+    "total": 28,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJsYe3gbpheS4R4qBrp072ah8",
+    "dataId": "0x2e7961ba81b787b1:0x1f6af64ea76ba0e2",
+    "reviews": [
+      {
+        "author": "Ahsan Azhari",
+        "rating": 5,
+        "text": "pelayanan sangat ramah,cepat,dan rapi,harga sangat terjangkau dan banyak pilihan ban nya",
+        "time": "3 bulan lalu"
+      },
+      {
+        "author": "Eko Rudianto",
+        "rating": 5,
+        "text": "saya salah satu pelanggan dari toko ban ini sejak toko ini berdiri. Banyak sekali pilihan pilahan ban, merek merek ban dan tentunya bisa menyesuaikan harga. Mulai dari harga yang murah hingga yang mahal tersedia disini. Menyediakan berbagai ukuran kendaraan bermotor roda dua khususnya. termasuk ban dalam. dan ban luar. Selain Lokasi yang sangat strategis dan berada djalan poros kabupate, tempat ini cukup bersih dan nyaman. Proses bongkar pasang juga sangat cepat karena didukung dengan alat yang moderen dan tenaga yang sudah profesional. Ban ban yang dijual disini sangat berkwalitas dan awet. Selain melayani eceran, juga melayani grosir.",
+        "time": "8 bulan lalu"
+      },
+      {
+        "author": "Fery Pitra Andri Prasetya",
+        "rating": 5,
+        "text": "Posisi lagi mudik terus ban botak iseng search toko khusus ban eh dapet toko ini.\n\nPelayanan cepat, harga standar, pemasangan juga menggunakan mesin jadi tidak merusak velg.",
+        "time": "2 tahun lalu"
+      },
+      {
+        "author": "Agiel Marchelino",
+        "rating": 5,
+        "text": "Isi ban nya lengkap",
+        "time": "3 bulan lalu"
+      },
+      {
+        "author": "Wawang",
+        "rating": 5,
+        "text": "good",
+        "time": "3 tahun lalu"
+      },
+      {
+        "author": "Barbershop Style pacitan",
+        "rating": 5,
+        "text": "Ok",
+        "time": "3 tahun lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:54:32.424Z"
+  },
+  "ChIJo1XdqfHcey4R0rc9Rv_jcnI": {
+    "matched": "Sejajar Wijaya Spare Part Motor (tambal Ban)",
+    "address": "Jl. Pantai Klayar No.KM, RW.2, Bolo, Kalak, Kec. Donorojo, Kabupaten Pacitan, Jawa Timur 63554, Indonesia",
+    "rating": 4.7,
+    "total": 3,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJo1XdqfHcey4R0rc9Rv_jcnI",
+    "dataId": "0x2e7bdcf1a9dd55a3:0x7272e3ff463db7d2",
+    "reviews": [
+      {
+        "author": "Munasir_",
+        "rating": 4,
+        "text": "Bengkel tambal ban dan saparepart motor di jalur utama wisata Pantai Klayar. Buka dari pagi sampai sore.",
+        "time": "sebulan lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:54:35.804Z"
+  },
+  "ChIJuSpMQtxheS4RC4kT2ocl6FY": {
+    "matched": "Dealer & Bengkel Resmi Honda AHASS 07394 Siswa Motor Pacitan",
+    "address": "Jl. Jend. A. Yani No.15, Krajan, Pacitan, Kec. Pacitan, Kabupaten Pacitan, Jawa Timur 63511, Indonesia",
+    "rating": 5,
+    "total": 3147,
+    "mapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJuSpMQtxheS4RC4kT2ocl6FY",
+    "dataId": "0x2e7961dc424c2ab9:0x56e82587da13890b",
+    "reviews": [
+      {
+        "author": "Yeni Hastutik",
+        "rating": 5,
+        "text": "Pelayanan baik dan ramah,\nHarga bersahabat.",
+        "time": "sebulan lalu"
+      },
+      {
+        "author": "Eka Haryanto",
+        "rating": 5,
+        "text": "Tolong prioritas kan yg oflin jg bos jgn yg onlen ters yg diduluin, kami semua castamer yg pengen pelayanan memuaskan,, masa antri servis dr jam 8 jam 1 blm dipegang jg,,, tolong dong pelayanan nya diperbaiki, terimakasih",
+        "time": "2 bulan lalu"
+      },
+      {
+        "author": "MEGA MENTARI",
+        "rating": 4,
+        "text": "Bapak/ibu, tolong kami diberikan estimasi waktu pengerjaan yang jujur 🥹 hari ini saya diberi tau vbelt waktunya diganti, namun masih bisa bertahan seminggu, part kosong di toko, kalau ganti beli di luar. Saya sudah tanyakan, kalau beli di luar apakah jadi lebih lama? Dijawabnya sama saja. Tp ternyata jd jauh lebih lama krn menunggu sparepart datang dan terpotong istirahat jumatan. Saya bertanya apakah jd lebih lama, karena memang saya tidak bisa menunggu lebih lama. Saya sengaja menunggu sampai selesei karena memang saya sudah ada acara seketika motornya selesei. Pelayan dan service nya nyaman kok, pelanggan akan kembali, jangan takut \"melewatkan rejeki\". Tp tolong jujur apabila ditanyakan estimasi. Jujur saya mengetik ini  dengan mata berkaca2 karena kecewa. Saya kecewa krn ekspektasi saya pada tempat ini. Seharusnya saya mengutamakan logika saya dan tidak usah ganti vbelt di sini tadi. Seharusnya sy tidak mendahulukan ekspektasi saya berdasarkan harapan yang diberikan pegawai.",
+        "time": "3 bulan lalu"
+      },
+      {
+        "author": "Bayu Aji Fath",
+        "rating": 1,
+        "text": "Pelayanan bengkel bagus, tidak ada masalah sama sekali. hanya saja ada bapak2 tukang survei yg sangat tidak respect , saya selalu nomor 1 ketika service tapi seakan ngak dianggap oleh bapak2 itu, bahkan saya disuruh geser dan memindahkan barang saya demi mensurvei konsumen lain. menurut saya ini sangat mengganggu sih, ngak berguna juga",
+        "time": "3 bulan lalu"
+      },
+      {
+        "author": "ninik nurhamidah",
+        "rating": 5,
+        "text": "Beli Honda ke mas Arif sangat recomended",
+        "time": "seminggu lalu"
+      },
+      {
+        "author": "Puji Laksono",
+        "rating": 5,
+        "text": "Pelayanan sangat bagus 👍",
+        "time": "setahun lalu"
+      }
+    ],
+    "fetchedAt": "2026-11-30T01:54:38.850Z"
   }
 }
